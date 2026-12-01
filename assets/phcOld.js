@@ -1,6 +1,4 @@
-/* ===== PHC shared script: language switcher, header/footer, navigation, reveal animations =====
-   كل صفحة تعرّف PAGE_T (ترجمات الصفحة) قبل تحميل هذا الملف.
-   الترجمات المشتركة (الغلاف، التذييل، الأزرار) موجودة هنا مرة واحدة فقط. */
+/* ===== PHC shared script: language switcher, header/footer, navigation, reveal animations ===== */
 (function () {
   var COMMON = {
     en: {
@@ -12,8 +10,6 @@
       "ft.contact": "Physiotherapy Services | Publications Team",
       "video.fallback": "Your browser does not support video playback.",
       "chip.rep3": "Repetitions: 3 times",
-      "chip.rep10": "Repetitions: 10 times",
-      "chip.hold10": "Hold: 10 seconds",
       "chip.hold30": "Hold: 30 seconds",
       "chip.time30": "Time: 30 seconds",
       "ft.msg":
@@ -29,48 +25,45 @@
       "ft.contact": "फिजियोथेरेपी सेवाएँ | प्रकाशन टीम",
       "video.fallback": "आपका ब्राउज़र वीडियो चलाने का समर्थन नहीं करता।",
       "chip.rep3": "दोहराव: 3 बार",
-      "chip.rep10": "दोहराव: 10 बार",
-      "chip.hold10": "रुकना: 10 सेकंड",
       "chip.hold30": "रुकना: 30 सेकंड",
       "chip.time30": "समय: 30 सेकंड",
       "ft.msg":
         "प्रिय मरीज़, यदि आपको अपनी स्थिति में कोई सुधार महसूस नहीं होता है, तो कृपया डॉक्टर से मिलें।",
       "ft.msg2": "हम आपके शीघ्र स्वस्थ होने की कामना करते हैं।",
     },
-    bn: {
-      "nav.label": "বিভাগগুলোর মধ্যে নেভিগেট করুন",
-      "logo.alt": "প্রাথমিক স্বাস্থ্যসেবা কেন্দ্রের লোগো",
-      "hero.sub": "ফিজিওথেরাপি সেবা",
-      "lbl.cover": "প্রচ্ছদ",
-      "lbl.end": "সমাপ্তি",
-      "ft.contact": "ফিজিওথেরাপি সেবা | প্রকাশনা দল",
-      "video.fallback": "আপনার ব্রাউজার ভিডিও চালানো সমর্থন করে না।",
-      "chip.rep3": "পুনরাবৃত্তি: ৩ বার",
-      "chip.rep10": "পুনরাবৃত্তি: ১০ বার",
-      "chip.hold10": "ধরে রাখা: ১০ সেকেন্ড",
-      "chip.hold30": "ধরে রাখা: ৩০ সেকেন্ড",
-      "chip.time30": "সময়: ৩০ সেকেন্ড",
+    ur: {
+      "nav.label": "حصوں کے درمیان نیویگیٹ کریں",
+      "logo.alt": "بنیادی صحت کی دیکھ بھال کے مراکز کا لوگو",
+      "hero.sub": "فزیوتھراپی خدمات",
+      "lbl.cover": "سرورق",
+      "lbl.end": "اختتام",
       "ft.msg":
-        "প্রিয় রোগী, আপনার অবস্থার কোনো উন্নতি অনুভব না করলে, অনুগ্রহ করে ডাক্তারের কাছে যান।",
-      "ft.msg2": "আপনার দ্রুত আরোগ্য কামনা করি।",
+        "محترم مریض، اگر آپ اپنی حالت میں کوئی بہتری محسوس نہ کریں تو براہِ کرم ڈاکٹر سے رجوع کریں۔",
+      "ft.msg2": "ہماری دعا ہے کہ آپ جلد صحت یاب ہوں۔",
+      "ft.contact": "فزیوتھراپی خدمات | اشاعتی ٹیم",
+      "video.fallback": "آپ کا براؤزر ویڈیو چلانے کی سہولت فراہم نہیں کرتا۔",
+      "chip.rep3": "تکرار: 3 مرتبہ",
+      "chip.hold30": "رکنا: 30 سیکنڈ",
+      "chip.time30": "وقت: 30 سیکنڈ",
     },
   };
   var P = window.PAGE_T || {},
     T = {};
-  ["en", "hi", "bn"].forEach(function (l) {
+  ["en", "hi", "ur"].forEach(function (l) {
     T[l] = Object.assign({}, COMMON[l], P[l] || {});
   });
-  var DIR = { ar: "rtl", en: "ltr", hi: "ltr", bn: "ltr" };
-  var LOGO = "../assets/primary-logo-white.png";
+  var DIR = { ar: "rtl", en: "ltr", hi: "ltr", ur: "rtl" };
+  var LOGO =
+    "https://raw.githubusercontent.com/physiotherapyphc-prog/home/refs/heads/main/assets/primary-logo-white.png";
 
-  /* ---------- العناصر المشتركة (تُحقن في كل صفحة) ---------- */
+  /* ---------- global variables ---------- */
   var chrome =
     '<div class="bar" aria-hidden="true"><i id="progress"></i></div>' +
     '<div class="lang" role="group" aria-label="اللغة / Language">' +
     '<button type="button" data-lang="ar" lang="ar">العربية</button>' +
     '<button type="button" data-lang="en" lang="en">English</button>' +
     '<button type="button" data-lang="hi" lang="hi">हिन्दी</button>' +
-    '<button type="button" data-lang="bn" lang="bn">বাংলা</button></div>' +
+    '<button type="button" data-lang="ur" lang="ur">اردو</button></div>' +
     '<nav class="dots" id="dots" aria-label="التنقل بين الأقسام"></nav>';
   document.body.insertAdjacentHTML("afterbegin", chrome);
 
@@ -106,7 +99,7 @@
     el.replaceWith(box.firstElementChild);
   });
 
-  /* ---------- محرك اللغات ---------- */
+  /* ---------- languages funcion---------- */
   var slides = [].slice.call(document.querySelectorAll(".slide"));
   var dots = document.getElementById("dots");
   var bar = document.getElementById("progress");
@@ -187,14 +180,6 @@
       u.searchParams.set("lang", lang);
       history.replaceState(null, "", u);
     } catch (e) {}
-    [].forEach.call(
-      document.querySelectorAll("a[data-keep-lang]"),
-      function (a) {
-        var u = new URL(a.getAttribute("href"), location.href);
-        u.searchParams.set("lang", lang);
-        a.href = u.href;
-      }
-    );
     if (keep > -1) slides[keep].scrollIntoView({ behavior: "instant" });
   }
   langBtns.forEach(function (b) {
@@ -203,7 +188,7 @@
     };
   });
 
-  /* اللغة محفوظة بين الصفحات (نفس المفتاح في كل الصفحات) */
+  /* save languages between pages */
   var start = "ar";
   try {
     start =
@@ -213,7 +198,7 @@
   } catch (e) {}
   setLang(start, false);
 
-  /* ---------- ظهور المحتوى + تشغيل الفيديو ---------- */
+  /* ---------- animations and video ---------- */
   var io = new IntersectionObserver(
     function (entries) {
       entries.forEach(function (e) {

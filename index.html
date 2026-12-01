@@ -8,9 +8,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Noto+Sans+Devanagari:wght@400;500;700;800&family=Noto+Sans+Bengali:wght@400;500;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Noto+Sans+Devanagari:wght@400;500;700;800&family=Noto+Nastaliq+Urdu:wght@400;500;700&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="assets/phc.css" />
+  <style>
+    :root {
+      --hero-bg: url("./assets/home/hero.jpg");
+    }
+  </style>
 </head>
 
 <body>
@@ -18,68 +23,354 @@
     تعليمات خاصة بالعلاج الطبيعي
   </div>
 
-  <section class="slide alt" data-label="حالات شائعة" data-i18n-label="lbl.b">
+  <!-- services of the physiotherapy departments -->
+  <section class="slide alt" data-label="الخدمات" data-i18n-label="lbl.services">
     <div class="inner one">
-      <h2 class="rv" style="--i: 0" data-i18n="b.title">حالات شائعة</h2>
-      <p class="when rv" style="--i: 1" data-i18n="b.lead">
-        اضغط على الرابط لمشاهدة التعليمات
+      <h2 class="rv" style="--i: 0" data-i18n="svc.title">خدمات أقسام العلاج الطبيعي</h2>
+      <p class="when rv" style="--i: 1" data-i18n="svc.lead">
+        تتوفر الخدمات حسب كل مركز صحي، راجع أوقات العمل أدناه.
+      </p>
+      <div class="cards" style="margin-top: 2rem">
+        <article class="card rv" style="--i: 2">
+          <div class="pic wide"><img src="./assets/home/svc-msk.jpg" alt="" /></div>
+          <div class="body">
+            <h3 data-i18n="svc.msk.t">وحدة علاج أمراض العظام والعضلات</h3>
+          </div>
+        </article>
+        <article class="card rv" style="--i: 3">
+          <div class="pic wide"><img src="./assets/home/svc-hydro.jpg" alt="" /></div>
+          <div class="body">
+            <h3 data-i18n="svc.hydro.t">وحدة العلاج المائي</h3>
+          </div>
+        </article>
+        <article class="card rv" style="--i: 4">
+          <div class="pic wide"><img src="./assets/home/svc-pediatric.jpg" alt="" /></div>
+          <div class="body">
+            <h3 data-i18n="svc.ped.t">وحدة علاج وتأهيل الأطفال</h3>
+          </div>
+        </article>
+        <article class="card rv" style="--i: 5">
+          <div class="pic wide"><img src="./assets/home/svc-neuro.jpg" alt="" /></div>
+          <div class="body">
+            <h3 data-i18n="svc.neuro.t">وحدة تأهيل أمراض الأعصاب</h3>
+          </div>
+        </article>
+        <article class="card rv" style="--i: 6">
+          <div class="pic wide"><img src="./assets/home/svc-sports.jpg" alt="" /></div>
+          <div class="body">
+            <h3 data-i18n="svc.sports.t">عيادة الإصابات الرياضية</h3>
+          </div>
+        </article>
+        <article class="card rv" style="--i: 7">
+          <div class="pic wide"><img src="./assets/home/svc-bppv.jpg" alt="" /></div>
+          <div class="body">
+            <h3 data-i18n="svc.bppv.t">عيادة الدوار الموضعي الحميد</h3>
+          </div>
+        </article>
+        <article class="card rv" style="--i: 8">
+          <div class="pic wide"><img src="./assets/home/svc-women.jpg" alt="" /></div>
+          <div class="body">
+            <h3 data-i18n="svc.women.t">عيادة صحة المرأة</h3>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- working hours per health centre -->
+  <section class="slide" data-label="أوقات العمل" data-i18n-label="lbl.hours">
+    <div class="inner one">
+      <h2 class="rv" style="--i: 0" data-i18n="hrs.title">أوقات العمل في أقسام العلاج الطبيعي بمراكز الرعاية الصحية
+        الأولية</h2>
+      <div class="centers">
+        <article class="center rv" style="--i: 2">
+          <h3 data-i18n="hrs.nbb">مركز بنك البحرين والكويت الصحي – عراد</h3>
+          <div class="shift"><b data-i18n="hrs.lblMorning">الفترة الصباحية</b><span data-i18n="hrs.morning">من الأحد إلى
+              الخميس، من 7:00 ص إلى 2:15 م</span></div>
+          <div class="shift"><b data-i18n="hrs.lblEvening">الفترة المسائية</b><span data-i18n="hrs.eve.monWed">الاثنين
+              والأربعاء، من 2:30 م إلى 6:30 م</span></div>
+          <div class="shift"><b data-i18n="hrs.lblServices">الخدمات</b></div>
+          <ul class="tags">
+            <li data-i18n="svc.msk.s">العظام والعضلات</li>
+            <li data-i18n="svc.hydro.s">العلاج المائي</li>
+            <li data-i18n="svc.women.s">صحة المرأة</li>
+            <li data-i18n="svc.home.s">الزيارات المنزلية</li>
+          </ul>
+        </article>
+        <article class="center rv" style="--i: 3">
+          <h3 data-i18n="hrs.halat">مركز حالة بوماهر الصحي</h3>
+          <div class="shift"><b data-i18n="hrs.lblMorning">الفترة الصباحية</b><span data-i18n="hrs.morning">من الأحد إلى
+              الخميس، من 7:00 ص إلى 2:15 م</span></div>
+          <div class="shift"><b data-i18n="hrs.lblEvening">الفترة المسائية</b><span data-i18n="hrs.eve.sunWed">الأحد
+              والأربعاء، من 2:30 م إلى 6:30 م</span></div>
+          <div class="shift"><b data-i18n="hrs.lblServices">الخدمات</b></div>
+          <ul class="tags">
+            <li data-i18n="svc.msk.s">العظام والعضلات</li>
+            <li data-i18n="svc.hydro.s">العلاج المائي</li>
+            <li data-i18n="svc.ped.s">الأطفال</li>
+            <li data-i18n="svc.neuro.s">الأعصاب</li>
+            <li data-i18n="svc.sports.s">الإصابات الرياضية</li>
+            <li data-i18n="svc.bppv.s">الدوار الموضعي الحميد</li>
+            <li data-i18n="svc.women.s">صحة المرأة</li>
+            <li data-i18n="svc.home.s">الزيارات المنزلية</li>
+          </ul>
+        </article>
+        <article class="center rv" style="--i: 4">
+          <h3 data-i18n="hrs.ibnsina">مركز ابن سينا الصحي</h3>
+          <div class="shift"><b data-i18n="hrs.lblMorning">الفترة الصباحية</b><span data-i18n="hrs.morning">من الأحد إلى
+              الخميس، من 7:00 ص إلى 2:15 م</span></div>
+          <div class="shift"><b data-i18n="hrs.lblEvening">الفترة المسائية</b><span data-i18n="hrs.eve.sunTue">الأحد
+              والثلاثاء، من 2:30 م إلى 6:30 م</span></div>
+          <div class="shift"><b data-i18n="hrs.lblServices">الخدمات</b></div>
+          <ul class="tags">
+            <li data-i18n="svc.msk.s">العظام والعضلات</li>
+            <li data-i18n="svc.hydro.s">العلاج المائي</li>
+            <li data-i18n="svc.home.s">الزيارات المنزلية</li>
+          </ul>
+        </article>
+        <article class="center rv" style="--i: 5">
+          <h3 data-i18n="hrs.isa">مركز مدينة عيسى الصحي</h3>
+          <div class="shift"><b data-i18n="hrs.lblMorning">الفترة الصباحية</b><span data-i18n="hrs.morning">من الأحد إلى
+              الخميس، من 7:00 ص إلى 2:15 م</span></div>
+          <div class="shift"><b data-i18n="hrs.lblEvening">الفترة المسائية</b><span data-i18n="hrs.eve.monWed">الاثنين
+              والأربعاء، من 2:30 م إلى 6:30 م</span></div>
+          <div class="shift"><b data-i18n="hrs.lblServices">الخدمات</b></div>
+          <ul class="tags">
+            <li data-i18n="svc.msk.s">العظام والعضلات</li>
+            <li data-i18n="svc.hydro.s">العلاج المائي</li>
+            <li data-i18n="svc.women.s">صحة المرأة</li>
+            <li data-i18n="svc.home.s">الزيارات المنزلية</li>
+          </ul>
+        </article>
+        <article class="center rv" style="--i: 6">
+          <h3 data-i18n="hrs.bilad">مركز البلاد القديم الصحي</h3>
+          <div class="shift"><b data-i18n="hrs.lblMorning">الفترة الصباحية</b><span data-i18n="hrs.morning">من الأحد إلى
+              الخميس، من 7:00 ص إلى 2:15 م</span></div>
+          <div class="shift none"><b data-i18n="hrs.lblEvening">الفترة المسائية</b><span data-i18n="hrs.eve.none">لا
+              توجد فترة مسائية</span></div>
+          <div class="shift"><b data-i18n="hrs.lblServices">الخدمات</b></div>
+          <ul class="tags">
+            <li data-i18n="svc.msk.s">العظام والعضلات</li>
+            <li data-i18n="svc.home.s">الزيارات المنزلية</li>
+          </ul>
+        </article>
+        <article class="center rv" style="--i: 6">
+          <h3 data-i18n="hrs.ahmed">مركز أحمد علي كانو الصحي</h3>
+          <div class="shift"><b data-i18n="hrs.lblMorning">الفترة الصباحية</b><span data-i18n="hrs.morning">من الأحد إلى
+              الخميس، من 7:00 ص إلى 2:15 م</span></div>
+          <div class="shift"><b data-i18n="hrs.lblEvening">الفترة المسائية</b><span data-i18n="hrs.eve.monWed">الاثنين
+              والأربعاء، من 2:30 م إلى 6:30 م</span></div>
+          <div class="shift"><b data-i18n="hrs.lblServices">الخدمات</b></div>
+          <ul class="tags">
+            <li data-i18n="svc.msk.s">العظام والعضلات</li>
+            <li data-i18n="svc.hydro.s">العلاج المائي</li>
+            <li data-i18n="svc.ped.s">الأطفال</li>
+            <li data-i18n="svc.neuro.s">الأعصاب</li>
+            <li data-i18n="svc.bppv.s">الدوار الموضعي الحميد</li>
+            <li data-i18n="svc.women.s">صحة المرأة</li>
+            <li data-i18n="svc.home.s">الزيارات المنزلية</li>
+          </ul>
+        </article>
+        <article class="center rv" style="--i: 6">
+          <h3 data-i18n="hrs.jaber">مركز الشيخ جابر الصباح الصحي</h3>
+          <div class="shift"><b data-i18n="hrs.lblMorning">الفترة الصباحية</b><span data-i18n="hrs.morning">من الأحد إلى
+              الخميس، من 7:00 ص إلى 2:15 م</span></div>
+          <div class="shift"><b data-i18n="hrs.lblEvening">الفترة المسائية</b><span data-i18n="hrs.eve.sunTue">الأحد
+              والثلاثاء، من 2:30 م إلى 6:30 م</span></div>
+          <div class="shift"><b data-i18n="hrs.lblServices">الخدمات</b></div>
+          <ul class="tags">
+            <li data-i18n="svc.msk.s">العظام والعضلات</li>
+            <li data-i18n="svc.hydro.s">العلاج المائي</li>
+            <li data-i18n="svc.ped.s">الأطفال</li>
+            <li data-i18n="svc.neuro.s">الأعصاب</li>
+            <li data-i18n="svc.women.s">صحة المرأة</li>
+            <li data-i18n="svc.bppv.s">الدوار الموضعي الحميد</li>
+            <li data-i18n="svc.home.s">الزيارات المنزلية</li>
+          </ul>
+        </article>
+        <article class="center rv" style="--i: 6">
+          <h3 data-i18n="hrs.mjk">مركز محمد جاسم كانو الصحي</h3>
+          <div class="shift"><b data-i18n="hrs.lblMorning">الفترة الصباحية</b><span data-i18n="hrs.morning">من الأحد إلى
+              الخميس، من 7:00 ص إلى 2:15 م</span></div>
+          <div class="shift"><b data-i18n="hrs.lblEvening">الفترة المسائية</b><span data-i18n="hrs.eve.sunWed">الأحد
+              والأربعاء، من 2:30 م إلى 6:30 م</span></div>
+          <div class="shift"><b data-i18n="hrs.lblServices">الخدمات</b></div>
+          <ul class="tags">
+            <li data-i18n="svc.msk.s">العظام والعضلات</li>
+            <li data-i18n="svc.ped.s">الأطفال</li>
+            <li data-i18n="svc.neuro.s">الأعصاب</li>
+            <li data-i18n="svc.bppv.s">الدوار الموضعي الحميد</li>
+            <li data-i18n="svc.women.s">صحة المرأة</li>
+            <li data-i18n="svc.home.s">الزيارات المنزلية</li>
+          </ul>
+        </article>
+        <article class="center rv" style="--i: 6">
+          <h3 data-i18n="hrs.hamad">مركز حمد كانو الصحي</h3>
+          <div class="shift"><b data-i18n="hrs.lblMorning">الفترة الصباحية</b><span data-i18n="hrs.morning">من الأحد إلى
+              الخميس، من 7:00 ص إلى 2:15 م</span></div>
+          <div class="shift"><b data-i18n="hrs.lblEvening">الفترة المسائية</b><span data-i18n="hrs.eve.sunTue">الأحد
+              والثلاثاء، من 2:30 م إلى 6:30 م</span></div>
+          <div class="shift"><b data-i18n="hrs.lblServices">الخدمات</b></div>
+          <ul class="tags">
+            <li data-i18n="svc.msk.s">العظام والعضلات</li>
+            <li data-i18n="svc.hydro.s">العلاج المائي</li>
+            <li data-i18n="svc.ped.s">الأطفال</li>
+            <li data-i18n="svc.neuro.s">الأعصاب</li>
+            <li data-i18n="svc.women.s">صحة المرأة</li>
+            <li data-i18n="svc.home.s">الزيارات المنزلية</li>
+          </ul>
+        </article>
+        <article class="center rv" style="--i: 6">
+          <h3 data-i18n="hrs.khalifa">مركز مدينة خليفة الصحي</h3>
+          <div class="shift"><b data-i18n="hrs.lblMorning">الفترة الصباحية</b><span data-i18n="hrs.morning">من الأحد إلى
+              الخميس، من 7:00 ص إلى 2:15 م</span></div>
+          <div class="shift none"><b data-i18n="hrs.lblEvening">الفترة المسائية</b><span data-i18n="hrs.eve.none">لا
+              توجد فترة مسائية</span></div>
+          <div class="shift"><b data-i18n="hrs.lblServices">الخدمات</b></div>
+          <ul class="tags">
+            <li data-i18n="svc.msk.s">العظام والعضلات</li>
+            <li data-i18n="svc.ped.s">الأطفال</li>
+            <li data-i18n="svc.neuro.s">الأعصاب</li>
+            <li data-i18n="svc.bppv.s">الدوار الموضعي الحميد</li>
+            <li data-i18n="svc.women.s">صحة المرأة</li>
+            <li data-i18n="svc.home.s">الزيارات المنزلية</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- referral -->
+  <section class="slide alt" data-label="آلية التحويل" data-i18n-label="lbl.referral">
+    <div class="inner one">
+      <h2 class="rv" style="--i: 0" data-i18n="ref.title">آلية التحويل لقسم العلاج الطبيعي</h2>
+      <div class="cards" style="margin-top: 2rem">
+        <article class="card rv" style="--i: 2">
+          <div class="pic extrawide"><img src="./assets/home/ref-doctor.jpg" alt="" /></div>
+          <div class="body">
+            <h3 data-i18n="ref.doctor.t">التحويل عن طريق الطبيب</h3>
+            <p data-i18n="ref.doctor.p">يتم التحويل لقسم العلاج الطبيعي عن طريق الطبيب.</p>
+          </div>
+        </article>
+        <article class="card rv" style="--i: 3">
+          <div class="pic extrawide"><img src="./assets/home/ref-appointments.jpg" alt="" /></div>
+          <div class="body">
+            <h3 data-i18n="ref.book.t">حجز الموعد</h3>
+            <p data-i18n="ref.book.p">يتم حجز موعد العلاج الطبيعي من قسم المواعيد.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- patient guide -->
+  <section class="slide" data-label="الدليل الإرشادي" data-i18n-label="lbl.guide">
+    <div class="inner one">
+      <h2 class="rv" style="--i: 0" data-i18n="guide.title">الدليل الإرشادي لمرضى العلاج الطبيعي</h2>
+      <div class="cards" style="margin-top: 2rem">
+        <article class="card rv" style="--i: 2">
+          <div class="pic square"><img src="./assets/home/guide-meal.jpg" alt="" /></div>
+          <div class="body">
+            <h3 data-i18n="guide.meal.t">تناول وجبة مناسبة قبل الحضور</h3>
+          </div>
+        </article>
+        <article class="card rv" style="--i: 3">
+          <div class="pic square"><img src="./assets/home/guide-early.jpg" alt="" /></div>
+          <div class="body">
+            <h3 data-i18n="guide.early.t">الوصول مبكراً</h3>
+          </div>
+        </article>
+        <article class="card rv" style="--i: 4">
+          <div class="pic square"><img src="./assets/home/guide-plan.jpg" alt="" /></div>
+          <div class="body">
+            <h3 data-i18n="guide.plan.t">الالتزام بالخطة العلاجية</h3>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- common conditions -->
+  <section class="slide alt" data-label="حالات شائعة" data-i18n-label="lbl.conditions">
+    <div class="inner one">
+      <h2 class="rv" style="--i: 0" data-i18n="cond.title">حالات شائعة</h2>
+      <p class="when rv" style="--i: 1" data-i18n="cond.lead">
+        اضغط على البطاقة لمشاهدة التعليمات
       </p>
       <div class="cards" style="margin-top: 2rem">
         <a href="./pages/CTS.html" class="card rv" style="--i: 2">
-          <div class="pic" data-ph="صورة 1">
-            <img src="./assets/CTS/carpal-tunnel-syndrome-hero.jpg" alt="صورة توضيحية لمتلازمة النفق الرسغي"
-              data-i18n-alt="b.c1.alt" />
-          </div>
+          <div class="pic"><img src="./assets/CTS/carpal-tunnel-syndrome-hero.jpg" alt="" /></div>
           <div class="body">
-            <h3 data-i18n="b.c1.t">متلازمة النفق الرسغي</h3>
-            <p data-i18n="b.c1.p">ألم وخدران في اليد والأصابع.</p>
+            <h3 data-i18n="cond.cts.t">متلازمة النفق الرسغي</h3>
+            <p data-i18n="cond.cts.p">ألم وخدران في اليد والأصابع.</p>
           </div>
         </a>
-        <a href="./pages/SholderPain.html" class="card rv" style="--i: 3">
-          <div class="pic" data-ph="صورة 2">
-            <img src="./assets/ShoulderPain/shoulder-pain-hero.jpg" alt="صورة توضيحية لآلام الكتف"
-              data-i18n-alt="b.c2.alt" />
-          </div>
+        <a href="./pages/ShoulderPain.html" class="card rv" style="--i: 3">
+          <div class="pic"><img src="./assets/ShoulderPain/shoulder-pain-hero.jpg" alt="" /></div>
           <div class="body">
-            <h3 data-i18n="b.c2.t">آلام الكتف</h3>
-            <p data-i18n="b.c2.p">نصائح لتخفيف آلام الكتف.</p>
+            <h3 data-i18n="cond.shoulder.t">آلام الكتف</h3>
+            <p data-i18n="cond.shoulder.p">نصائح لتخفيف آلام الكتف.</p>
           </div>
         </a>
         <a href="./pages/NeckPain.html" class="card rv" style="--i: 4">
-          <div class="pic" data-ph="صورة 3">
-            <img src="./assets/NeckPain/neck-pain-hero.jpg" alt="صورة توضيحية لآلام الرقبة" data-i18n-alt="b.c3.alt" />
-          </div>
+          <div class="pic"><img src="./assets/NeckPain/neck-pain-hero.jpg" alt="" /></div>
           <div class="body">
-            <h3 data-i18n="b.c3.t">آلام الرقبة</h3>
-            <p data-i18n="b.c3.p">معلومات عن مشاكل الرقبة.</p>
+            <h3 data-i18n="cond.neck.t">آلام الرقبة</h3>
+            <p data-i18n="cond.neck.p">معلومات عن مشاكل الرقبة.</p>
           </div>
         </a>
         <a href="./pages/LBP.html" class="card rv" style="--i: 5">
-          <div class="pic" data-ph="صورة 4">
-            <img src="./assets/LBP/LBP-Hero.jpg" alt="صورة توضيحية لآلام أسفل الظهر" data-i18n-alt="b.c4.alt" />
-          </div>
+          <div class="pic"><img src="./assets/LBP/LBP-Hero.jpg" alt="" /></div>
           <div class="body">
-            <h3 data-i18n="b.c4.t">آلام أسفل الظهر</h3>
-            <p data-i18n="b.c4.p">نحو ظهرٍ سليم.</p>
+            <h3 data-i18n="cond.lbp.t">آلام أسفل الظهر</h3>
+            <p data-i18n="cond.lbp.p">نحو ظهرٍ سليم.</p>
           </div>
         </a>
         <a href="./pages/KneePain.html" class="card rv" style="--i: 6">
-          <div class="pic" data-ph="صورة 5">
-            <img src="./assets/KneePain/Knee-Pain-hero.jpg" alt="صورة توضيحية لآلام الركبة" data-i18n-alt="b.c5.alt" />
-          </div>
+          <div class="pic"><img src="./assets/KneePain/Knee-Pain-hero.jpg" alt="" /></div>
           <div class="body">
-            <h3 data-i18n="b.c5.t">آلام الركبة</h3>
-            <p data-i18n="b.c5.p">للحد من مشاكل الاحتكاك.</p>
+            <h3 data-i18n="cond.knee.t">آلام الركبة</h3>
+            <p data-i18n="cond.knee.p">للحد من مشاكل الاحتكاك.</p>
           </div>
         </a>
         <a href="./pages/PF.html" class="card rv" style="--i: 7">
-          <div class="pic" data-ph="صورة 6">
-            <img src="./assets/PlanterFascities/planter-fascities-hero.jpg" alt="صورة توضيحية لألم باطن القدم"
-              data-i18n-alt="b.c6.alt" />
-          </div>
+          <div class="pic"><img src="./assets/PlanterFascities/planter-fascities-hero.jpg" alt="" /></div>
           <div class="body">
-            <h3 data-i18n="b.c6.t">التهاب اللفافة الأخمصية</h3>
-            <p data-i18n="b.c6.p">ألم باطن القدم.</p>
+            <h3 data-i18n="cond.pf.t">التهاب اللفافة الأخمصية</h3>
+            <p data-i18n="cond.pf.p">ألم باطن القدم.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- important information -->
+  <section class="slide" data-label="معلومات مهمة" data-i18n-label="lbl.info">
+    <div class="inner one">
+      <h2 class="rv" style="--i: 0" data-i18n="info.title">معلومات مهمة</h2>
+      <p class="when rv" style="--i: 1" data-i18n="info.lead">
+        اضغط على البطاقة لمشاهدة التعليمات
+      </p>
+      <div class="cards" style="margin-top: 2rem">
+        <a href="./pages/BackErgo.html" class="card rv" style="--i: 2">
+          <div class="pic"><img src="./assets/BackErgo/back-ergo-hero.jpg" alt="" /></div>
+          <div class="body">
+            <h3 data-i18n="info.back.t">نحو ظهرٍ سليم</h3>
+            <p data-i18n="info.back.p">إرشادات السلامة للتقليل من مشاكل الظهر.</p>
+          </div>
+        </a>
+        <a href="./pages/NeckErgo.html" class="card rv" style="--i: 3">
+          <div class="pic"><img src="./assets/NeckErgo/neck-Ergo-hero.png" alt="" /></div>
+          <div class="body">
+            <h3 data-i18n="info.neck.t">كيف تحمي الرقبة</h3>
+            <p data-i18n="info.neck.p">الطريقة السليمة لحماية مفصل الرقبة.</p>
+          </div>
+        </a>
+        <a href="./pages/ShoulderErgo.html" class="card rv" style="--i: 4">
+          <div class="pic"><img src="./assets/ShoulderErgo/Shoulder-Ergo-Hero.png" alt="" /></div>
+          <div class="body">
+            <h3 data-i18n="info.shoulder.t">حماية مفصل الكتف</h3>
+            <p data-i18n="info.shoulder.p">العادات الصحيحة والخاطئة لحماية مفصل الكتف.</p>
           </div>
         </a>
       </div>
@@ -90,37 +381,239 @@
   <div data-phc="footer"></div>
 
   <script>
-    /* ترجمات هذه الصفحة فقط. الترجمات المشتركة في assets/phc.js */
+    /* page translations: key names follow section.element (e.g. cond.cts.t, hrs.nbb, svc.msk.s) */
     window.PAGE_T = {
       en: {
-        "doc.title":
-          "Physiotherapy Special Instructions| Primary Healthcare Centres",
+        "doc.title": "Physiotherapy Special Instructions | Primary Healthcare Centres",
         "hero.title": "Physiotherapy Special Instructions",
-        "b.title": "Common conditions",
-        "b.lead": "Click the image for more informations",
-        "b.c1.alt": "Carpal tunnel syndrom",
-        "b.c1.t": "Carpal tunnel syndrom",
-        "b.c1.p": "Numbness and pain in the wrist and fingers.",
-        "b.c1.alt": "image illustration",
-        "b.c2.alt": "image illustration",
-        "b.c3.alt": "image illustration",
-        "b.c4.alt": "image illustration",
-        "b.c5.alt": "image illustration",
-        "b.c6.alt": "image illustration",
+        "lbl.conditions": "Common conditions",
+        "lbl.info": "Important information",
+        "lbl.services": "Services",
+        "lbl.hours": "Working hours",
+        "lbl.referral": "Referral",
+        "lbl.guide": "Patient guide",
+        "cond.title": "Common Conditions",
+        "cond.lead": "Click a card to view the instructions",
+        "cond.cts.t": "Carpal Tunnel Syndrome",
+        "cond.cts.p": "Pain and numbness in the hand and fingers.",
+        "cond.shoulder.t": "Shoulder Pain",
+        "cond.shoulder.p": "Tips to relieve shoulder pain.",
+        "cond.neck.t": "Neck Pain",
+        "cond.neck.p": "Information about neck problems.",
+        "cond.lbp.t": "Low Back Pain",
+        "cond.lbp.p": "Towards a healthy back.",
+        "cond.knee.t": "Knee Pain",
+        "cond.knee.p": "To reduce friction-related problems.",
+        "cond.pf.t": "Plantar Fasciitis",
+        "cond.pf.p": "Pain in the sole of the foot.",
+        "info.title": "Important Information",
+        "info.lead": "Click a card to view the instructions",
+        "info.back.t": "Towards a Healthy Back",
+        "info.back.p": "Safety guidance to reduce back problems.",
+        "info.neck.t": "How to Protect Your Neck",
+        "info.neck.p": "The correct way to use your neck joint.",
+        "info.shoulder.t": "Protecting Your Shoulder Joint",
+        "info.shoulder.p": "Right and wrong habits for protecting the shoulder joint.",
+        "svc.title": "Physiotherapy Department Services",
+        "svc.lead": "Services vary by health centre; see the working hours below.",
+        "svc.msk.t": "Musculoskeletal Unit",
+        "svc.msk.s": "Musculoskeletal",
+        "svc.hydro.t": "Hydrotherapy Unit",
+        "svc.hydro.s": "Hydrotherapy",
+        "svc.ped.t": "Pediatric Treatment and Rehabilitation Unit",
+        "svc.ped.s": "Pediatric",
+        "svc.neuro.t": "Neurological Rehabilitation Unit",
+        "svc.neuro.s": "Neurological",
+        "svc.sports.t": "Sports Injury Clinic",
+        "svc.sports.s": "Sports injuries",
+        "svc.bppv.t": "Benign Paroxysmal Positional Vertigo (BPPV) Clinic",
+        "svc.bppv.s": "BPPV vertigo",
+        "svc.women.t": "Women's Health Clinic",
+        "svc.women.s": "Women's health",
+        "svc.home.s": "Home visits",
+        "hrs.title": "Working Hours of the Physiotherapy Departments at Primary Healthcare Centres",
+        "hrs.lblMorning": "Morning",
+        "hrs.lblEvening": "Evening",
+        "hrs.lblServices": "Services",
+        "hrs.morning": "Sunday to Thursday, 7:00 am – 2:15 pm",
+        "hrs.eve.sunWed": "Sunday and Wednesday, 2:30 pm – 6:30 pm",
+        "hrs.eve.monWed": "Monday and Wednesday, 2:30 pm – 6:30 pm",
+        "hrs.eve.sunTue": "Sunday and Tuesday, 2:30 pm – 6:30 pm",
+        "hrs.eve.none": "No evening shift",
+        "hrs.nbb": "NBB Arad Health Centre",
+        "hrs.halat": "Halat Bu Maher Health Centre",
+        "hrs.ibnsina": "Ibn Sina Health Centre",
+        "hrs.isa": "Isa Town Health Centre",
+        "hrs.bilad": "Bilad Al Qadeem Health Centre",
+        "hrs.ahmed": "Ahmed Ali Kanoo Health Centre",
+        "hrs.jaber": "Shaikh Jaber Al-Sabah Health Centre",
+        "hrs.mjk": "Mohammad Jasim Kanoo Health Centre",
+        "hrs.hamad": "Hamad Kanoo Health Centre",
+        "hrs.khalifa": "Madinat Khalifa Health Centre",
+        "ref.title": "Physiotherapy Referral",
+        "ref.doctor.t": "Referral by the Doctor",
+        "ref.doctor.p": "The transfer to the physiotherapy department is done through the doctor.",
+        "ref.book.t": "Booking the Appointment",
+        "ref.book.p": "The physiotherapy appointment is booked through the appointments department.",
+        "guide.title": "Patient Guide for Physiotherapy",
+        "guide.meal.t": "Have a proper meal before attending",
+        "guide.early.t": "Arrive early",
+        "guide.plan.t": "Stick to the treatment plan"
       },
       hi: {
-        "doc.title": "फिजियोथेरेपी विशेष निर्देश | प्राथमिक स्वास्थ्य केंद्र",
-        "hero.title": "फिजियोथेरपी के खास निर्देश",
-        "b.title": "सामान्य परिस्थितियाँ",
-        "b.lead": "अधिक जानकारी के लिए चित्र पर क्लिक करें",
+        "doc.title": "फिजियोथेरेपी के विशेष निर्देश | प्राथमिक स्वास्थ्य देखभाल केंद्र",
+        "hero.title": "फिजियोथेरेपी के विशेष निर्देश",
+        "lbl.conditions": "सामान्य स्थितियाँ",
+        "lbl.info": "महत्वपूर्ण जानकारी",
+        "lbl.services": "सेवाएँ",
+        "lbl.hours": "कार्य-समय",
+        "lbl.referral": "रेफ़रल",
+        "lbl.guide": "मरीज़ मार्गदर्शिका",
+        "cond.title": "सामान्य स्थितियाँ",
+        "cond.lead": "निर्देश देखने के लिए कार्ड पर क्लिक करें",
+        "cond.cts.t": "कार्पल टनल सिंड्रोम",
+        "cond.cts.p": "हाथ और उँगलियों में दर्द और सुन्नपन।",
+        "cond.shoulder.t": "कंधे का दर्द",
+        "cond.shoulder.p": "कंधे के दर्द को कम करने के सुझाव।",
+        "cond.neck.t": "गर्दन का दर्द",
+        "cond.neck.p": "गर्दन की समस्याओं के बारे में जानकारी।",
+        "cond.lbp.t": "कमर दर्द",
+        "cond.lbp.p": "स्वस्थ पीठ की ओर।",
+        "cond.knee.t": "घुटने का दर्द",
+        "cond.knee.p": "घर्षण से जुड़ी समस्याओं को कम करने के लिए।",
+        "cond.pf.t": "प्लांटर फैशिआइटिस",
+        "cond.pf.p": "तलवे का दर्द।",
+        "info.title": "महत्वपूर्ण जानकारी",
+        "info.lead": "निर्देश देखने के लिए कार्ड पर क्लिक करें",
+        "info.back.t": "स्वस्थ पीठ की ओर",
+        "info.back.p": "पीठ की समस्याएँ कम करने के लिए सुरक्षा निर्देश।",
+        "info.neck.t": "अपनी गर्दन की रक्षा कैसे करें",
+        "info.neck.p": "गर्दन के जोड़ के सही उपयोग का तरीका।",
+        "info.shoulder.t": "कंधे के जोड़ की सुरक्षा",
+        "info.shoulder.p": "कंधे के जोड़ की सुरक्षा के लिए सही और गलत आदतें।",
+        "svc.title": "फिजियोथेरेपी विभागों की सेवाएँ",
+        "svc.lead": "सेवाएँ स्वास्थ्य केंद्र के अनुसार उपलब्ध हैं; नीचे दिए गए कार्य-समय देखें।",
+        "svc.msk.t": "हड्डी और मांसपेशी रोग उपचार इकाई",
+        "svc.msk.s": "हड्डी व मांसपेशी",
+        "svc.hydro.t": "जल चिकित्सा (हाइड्रोथेरेपी) इकाई",
+        "svc.hydro.s": "जल चिकित्सा",
+        "svc.ped.t": "बाल उपचार एवं पुनर्वास इकाई",
+        "svc.ped.s": "बाल रोग",
+        "svc.neuro.t": "तंत्रिका रोग पुनर्वास इकाई",
+        "svc.neuro.s": "तंत्रिका",
+        "svc.sports.t": "खेल चोट क्लिनिक",
+        "svc.sports.s": "खेल चोट",
+        "svc.bppv.t": "सौम्य पोज़िशनल वर्टिगो (BPPV) क्लिनिक",
+        "svc.bppv.s": "वर्टिगो (BPPV)",
+        "svc.women.t": "महिला स्वास्थ्य क्लिनिक",
+        "svc.women.s": "महिला स्वास्थ्य",
+        "svc.home.s": "होम विज़िट",
+        "hrs.title": "प्राथमिक स्वास्थ्य देखभाल केंद्रों में फिजियोथेरेपी विभागों के कार्य-समय",
+        "hrs.lblMorning": "सुबह की पाली",
+        "hrs.lblEvening": "शाम की पाली",
+        "hrs.lblServices": "सेवाएँ",
+        "hrs.morning": "रविवार से गुरुवार, सुबह 7:00 से दोपहर 2:15 बजे तक",
+        "hrs.eve.sunWed": "रविवार और बुधवार, दोपहर 2:30 से शाम 6:30 बजे तक",
+        "hrs.eve.monWed": "सोमवार और बुधवार, दोपहर 2:30 से शाम 6:30 बजे तक",
+        "hrs.eve.sunTue": "रविवार और मंगलवार, दोपहर 2:30 से शाम 6:30 बजे तक",
+        "hrs.eve.none": "शाम की पाली नहीं",
+        "hrs.nbb": "एनबीबी अराद स्वास्थ्य केंद्र",
+        "hrs.halat": "हालत बू माहिर स्वास्थ्य केंद्र",
+        "hrs.ibnsina": "इब्न सीना स्वास्थ्य केंद्र",
+        "hrs.isa": "ईसा टाउन स्वास्थ्य केंद्र",
+        "hrs.bilad": "बिलाद अल क़दीम स्वास्थ्य केंद्र",
+        "hrs.ahmed": "अहमद अली कानू स्वास्थ्य केंद्र",
+        "hrs.jaber": "शेख़ जाबिर अल-सबाह स्वास्थ्य केंद्र",
+        "hrs.mjk": "मोहम्मद जासिम कानू स्वास्थ्य केंद्र",
+        "hrs.hamad": "हमद कानू स्वास्थ्य केंद्र",
+        "hrs.khalifa": "मदीनत ख़लीफ़ा स्वास्थ्य केंद्र",
+        "ref.title": "फिजियोथेरेपी विभाग में रेफ़रल की प्रक्रिया",
+        "ref.doctor.t": "डॉक्टर के माध्यम से रेफ़रल",
+        "ref.doctor.p": "फिजियोथेरेपी विभाग में स्थानांतरण डॉक्टर के माध्यम से किया जाता है।",
+        "ref.book.t": "अपॉइंटमेंट बुक करना",
+        "ref.book.p": "फिजियोथेरेपी की अपॉइंटमेंट अपॉइंटमेंट विभाग से बुक की जाती है।",
+        "guide.title": "फिजियोथेरेपी मरीज़ों के लिए मार्गदर्शिका",
+        "guide.meal.t": "आने से पहले उचित भोजन करें",
+        "guide.early.t": "समय से पहले पहुँचें",
+        "guide.plan.t": "उपचार योजना का पालन करें"
       },
-      bn: {
-        "doc.title":
-          "ফিজিওথেরাপি বিশেষ নির্দেশনা | প্রাইমারি হেলথকেয়ার সেন্টার",
-        "hero.title": "ফিজিওথেরাপি বিশেষ নির্দেশনা",
-        "b.title": "সাধারণ শর্তাবলী",
-        "b.lead": "আরও তথ্যের জন্য ছবিটিতে ক্লিক করুন",
-      },
+      ur: {
+        "doc.title": "فزیوتھراپی کی خصوصی ہدایات | بنیادی صحت کی دیکھ بھال کے مراکز",
+        "hero.title": "فزیوتھراپی کی خصوصی ہدایات",
+        "lbl.conditions": "عام حالات",
+        "lbl.info": "اہم معلومات",
+        "lbl.services": "خدمات",
+        "lbl.hours": "اوقاتِ کار",
+        "lbl.referral": "ریفرل",
+        "lbl.guide": "رہنما اصول",
+        "cond.title": "عام حالات",
+        "cond.lead": "ہدایات دیکھنے کے لیے کارڈ پر کلک کریں",
+        "cond.cts.t": "کارپل ٹنل سنڈروم",
+        "cond.cts.p": "ہاتھ اور انگلیوں میں درد اور سن ہونا۔",
+        "cond.shoulder.t": "کندھے کا درد",
+        "cond.shoulder.p": "کندھے کے درد میں کمی کے مشورے۔",
+        "cond.neck.t": "گردن کا درد",
+        "cond.neck.p": "گردن کے مسائل کے بارے میں معلومات۔",
+        "cond.lbp.t": "کمر کا درد",
+        "cond.lbp.p": "صحت مند پیٹھ کی طرف۔",
+        "cond.knee.t": "گھٹنے کا درد",
+        "cond.knee.p": "رگڑ سے جڑے مسائل کو کم کرنے کے لیے۔",
+        "cond.pf.t": "پلانٹر فیشیائٹس",
+        "cond.pf.p": "پاؤں کے تلوے کا درد۔",
+        "info.title": "اہم معلومات",
+        "info.lead": "ہدایات دیکھنے کے لیے کارڈ پر کلک کریں",
+        "info.back.t": "صحت مند پیٹھ کی طرف",
+        "info.back.p": "پیٹھ کے مسائل کم کرنے کے لیے حفاظتی ہدایات۔",
+        "info.neck.t": "اپنی گردن کی حفاظت کیسے کریں",
+        "info.neck.p": "گردن کے جوڑ کے درست استعمال کا طریقہ۔",
+        "info.shoulder.t": "کندھے کے جوڑ کی حفاظت",
+        "info.shoulder.p": "کندھے کے جوڑ کی حفاظت کے لیے درست اور غلط عادات۔",
+        "svc.title": "فزیوتھراپی شعبوں کی خدمات",
+        "svc.lead": "خدمات ہر ہیلتھ سینٹر کے مطابق دستیاب ہیں؛ نیچے اوقاتِ کار دیکھیں۔",
+        "svc.msk.t": "پٹھوں اور ہڈیوں کا یونٹ",
+        "svc.msk.s": "ہڈی اور پٹھے",
+        "svc.hydro.t": "ہائیڈرو تھراپی یونٹ",
+        "svc.hydro.s": "ہائیڈرو تھراپی",
+        "svc.ped.t": "بچوں کے علاج اور بحالی کا یونٹ",
+        "svc.ped.s": "بچوں کا",
+        "svc.neuro.t": "اعصابی بیماریوں کی بحالی کا یونٹ",
+        "svc.neuro.s": "اعصاب",
+        "svc.sports.t": "کھیلوں کی چوٹ کا کلینک",
+        "svc.sports.s": "کھیلوں کی چوٹ",
+        "svc.bppv.t": "خوش خیم وضعی چکر (BPPV) کلینک",
+        "svc.bppv.s": "چکر (BPPV)",
+        "svc.women.t": "خواتین کی صحت کا کلینک",
+        "svc.women.s": "خواتین کی صحت",
+        "svc.home.s": "گھریلو دورے",
+        "hrs.title": "بنیادی صحت کی دیکھ بھال کے مراکز میں فزیوتھراپی شعبوں کے اوقاتِ کار",
+        "hrs.lblMorning": "صبح کی شفٹ",
+        "hrs.lblEvening": "شام کی شفٹ",
+        "hrs.lblServices": "خدمات",
+        "hrs.morning": "اتوار سے جمعرات، صبح 7:00 سے دوپہر 2:15 بجے تک",
+        "hrs.eve.sunWed": "اتوار اور بدھ، دوپہر 2:30 سے شام 6:30 بجے تک",
+        "hrs.eve.monWed": "پیر اور بدھ، دوپہر 2:30 سے شام 6:30 بجے تک",
+        "hrs.eve.sunTue": "اتوار اور منگل، دوپہر 2:30 سے شام 6:30 بجے تک",
+        "hrs.eve.none": "شام کی شفٹ نہیں",
+        "hrs.nbb": "این بی بی عراد ہیلتھ سینٹر",
+        "hrs.halat": "حالت بوماہر ہیلتھ سینٹر",
+        "hrs.ibnsina": "ابنِ سینا ہیلتھ سینٹر",
+        "hrs.isa": "عیسیٰ ٹاؤن ہیلتھ سینٹر",
+        "hrs.bilad": "بلاد القدیم ہیلتھ سینٹر",
+        "hrs.ahmed": "احمد علی کانو ہیلتھ سینٹر",
+        "hrs.jaber": "شیخ جابر الصباح ہیلتھ سینٹر",
+        "hrs.mjk": "محمد جاسم کانو ہیلتھ سینٹر",
+        "hrs.hamad": "حمد کانو ہیلتھ سینٹر",
+        "hrs.khalifa": "مدینہ خلیفہ ہیلتھ سینٹر",
+        "ref.title": "فزیوتھراپی شعبے میں ریفرل کا طریقۂ کار",
+        "ref.doctor.t": "ڈاکٹر کے ذریعے ریفرل",
+        "ref.doctor.p": "فزیوتھراپی شعبے میں منتقلی ڈاکٹر کے ذریعے کی جاتی ہے۔",
+        "ref.book.t": "اپائنٹمنٹ بک کرنا",
+        "ref.book.p": "فزیوتھراپی کا وقت اپائنٹمنٹ ڈیپارٹمنٹ سے بک کیا جاتا ہے۔",
+        "guide.title": "فزیوتھراپی کے مریضوں کے لیے رہنما اصول",
+        "guide.meal.t": "حاضری سے پہلے مناسب کھانا کھائیں",
+        "guide.early.t": "جلدی پہنچیں",
+        "guide.plan.t": "علاجی منصوبے پر عمل کریں"
+      }
     };
   </script>
   <script src="assets/phc.js"></script>
