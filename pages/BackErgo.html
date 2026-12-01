@@ -1,772 +1,691 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>نحو ظهرٍ سليم | مراكز الرعاية الصحية الأولية</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Noto+Sans+Devanagari:wght@400;500;700;800&family=Noto+Nastaliq+Urdu:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="../assets/phc.css" />
-    <style>
-      :root {
-        --hero-bg: url("../assets/BackErgo/back-ergo-hero.jpg");
-      }
-    </style>
-  </head>
 
-  <body>
-    <!-- the hero page (shared) -->
-    <div data-phc="hero" data-title-key="hero.title">نحو ظهرٍ سليم</div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>نحو ظهرٍ سليم | مراكز الرعاية الصحية الأولية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Noto+Sans+Devanagari:wght@400;500;700;800&family=Noto+Nastaliq+Urdu:wght@400;500;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/phc.css" />
+  <style>
+    :root {
+      --hero-bg: url("../assets/BackErgo/back-ergo-hero.jpg");
+    }
+  </style>
+</head>
 
-    <!-- mattress (template A) -->
-    <section
-      class="slide"
-      data-label="المرتبة المناسبة"
-      data-i18n-label="lbl.mattress"
-    >
-      <div class="inner one">
-        <h2 class="rv" style="--i: 0" data-i18n="mattress.title">
-          اختيار مرتبة السرير المناسبة
-        </h2>
-        <div
-          class="pic wide deco rv"
-          style="--i: 1"
-          data-ph="صورة توضح تأثير المرتبة على الظهر"
-        >
-          <img
-            src="../assets/BackErgo/mattress selection 2.jfif"
-            alt="اختيار المرتبة المناسبة"
-            data-i18n-alt="mattress.alt"
-          />
-        </div>
+<body>
+  <!-- the hero page (shared) -->
+  <div data-phc="hero" data-title-key="hero.title">نحو ظهرٍ سليم</div>
+
+  <!-- mattress (template A) -->
+  <section class="slide" data-label="المرتبة المناسبة" data-i18n-label="lbl.mattress">
+    <div class="inner one">
+      <h2 class="rv" style="--i: 0" data-i18n="mattress.title">
+        اختيار مرتبة السرير المناسبة
+      </h2>
+      <div class="pic wide deco rv" style="--i: 1" data-ph="صورة توضح تأثير المرتبة على الظهر">
+        <img src="../assets/BackErgo/mattress selection 2.jfif" alt="اختيار المرتبة المناسبة"
+          data-i18n-alt="mattress.alt" />
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- mattress tips (template E) -->
-    <section
-      class="slide"
-      data-label="تعليمات اختيار المرتبة"
-      data-i18n-label="lbl.mattressTips"
-    >
-      <div class="inner one">
-        <h2 class="rv" style="--i: 0" data-i18n="tips.title">
-          اختر مرتبة السرير المناسبة حسب التعليمات الآتية
-        </h2>
-        <div class="compare">
-          <div class="col do rv" style="--i: 1">
-            <h3 data-i18n="tips.do">مواصفات المرتبة الجيدة</h3>
-            <ul>
-              <li data-i18n="tips.do1">
-                <b>دعم استقامة العمود الفقري:</b> تحافظ على المنحنى الطبيعي
-                للجسم وتوزع الوزن بالتساوي لمنع آلام الظهر.
-              </li>
-              <li data-i18n="tips.do2">
-                <b>الصلابة المتوسطة والمرونة:</b> توفر توازناً مثالياً بين
-                الراحة والدعم، فلا تكون شديدة الصلابة ولا شديدة الهبوط.
-              </li>
-              <li data-i18n="tips.do3">
-                <b>تقليل نقل الحركة وعزل الاهتزاز:</b> تمنع انتقال الاهتزازات
-                عند حركة الشريك الآخر على السرير، مما يضمن نوماً متواصلاً.
-              </li>
-            </ul>
-          </div>
-          <div class="col dont rv" style="--i: 2">
-            <h3 data-i18n="tips.dont">علامات المرتبة السيئة</h3>
-            <ul>
-              <li data-i18n="tips.dont1">
-                <b>الهبوط والتكتل الواضح:</b> وجود انخفاض أو غوص في المنتصف أو
-                الأطراف، مما يسبب التواء العمود الفقري أثناء النوم.
-              </li>
-              <li data-i18n="tips.dont2">
-                <b>الصلابة المفرطة أو الليونة الزائدة:</b> الصلابة المفرطة تسبب
-                آلاماً في نقاط الضغط، والليونة الزائدة تحرم الجسم من الدعم
-                اللازم.
-              </li>
-              <li data-i18n="tips.dont3">
-                <b>الاضطرار للاستيقاظ بآلام مستمرة:</b> الشعور بتيبس في الظهر أو
-                خدر أو تعب عند الاستيقاظ، مما يدل على عدم كفاءة المرتبة.
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- sleeping position -->
-    <section
-      class="slide alt flip"
-      data-label="وضعيات النوم"
-      data-i18n-label="lbl.sleep"
-    >
-      <div class="inner one">
-        <h2 class="rv" style="--i: 0" data-i18n="sleep.title">
-          وضعيات النوم الصحيحة
-        </h2>
-        <div class="pic wide deco rv" style="--i: 1" data-ph="صورة كبيرة">
-          <img
-            src="../assets/BackErgo/sleeping position3.jfif"
-            alt="صورة توضح وضعيات النوم الصحيحة"
-            data-i18n-alt="sleep.alt"
-          />
-        </div>
-        <p class="big-lead rv" style="--i: 2" data-i18n="sleep.text">
-          وضع <b>وسادة</b> تحت الركبتين أثناء النوم يساعد على استقامة العمود
-          الفقري وتقليل الضغط على أسفل الظهر، مما يجعل النوم أكثر راحة
-          واستقراراً.
-        </p>
-      </div>
-    </section>
-
-    <!-- why the sleeping position helps -->
-    <section
-      class="slide alt flip"
-      data-label="فوائد الوضع"
-      data-i18n-label="lbl.sleepWhy"
-    >
-      <div class="inner one">
-        <h2 class="rv" style="--i: 0" data-i18n="sleepWhy.title">
-          لماذا هذا الوضع مفيد؟
-        </h2>
-        <div class="compare">
-          <div class="col do rv" style="--i: 1">
-            <h3 data-i18n="sleepWhy.h1">فوائد هذا الوضع</h3>
-            <ul>
-              <li data-i18n="sleepWhy.b1">
-                <b>تقليل الضغط على أسفل الظهر:</b> رفع الركبتين قليلاً يخفف الشد
-                على العضلات القطنية ويمنح العمود الفقري وضعاً طبيعياً.
-              </li>
-              <li data-i18n="sleepWhy.b2">
-                <b>تحسين الدورة الدموية:</b> يساعد هذا الوضع على تدفق الدم
-                بسلاسة في الساقين، خصوصاً لمن يعانون من التورم أو التعب.
-              </li>
-              <li data-i18n="sleepWhy.b3">
-                <b>تخفيف التوتر العضلي:</b> يساعد على استرخاء عضلات الساقين
-                والوركين، مما يقلل من التشنجات أثناء النوم.
-              </li>
-            </ul>
-          </div>
-          <div class="col do rv" style="--i: 2">
-            <h3 data-i18n="sleepWhy.h2">كيفية استخدام الوسادة بشكل صحيح</h3>
-            <ul>
-              <li data-i18n="sleepWhy.u1">
-                اختر <b>وسادة متوسطة الارتفاع</b> بحيث ترفع الركبتين دون أن تسبب
-                انحناءً زائداً.
-              </li>
-              <li data-i18n="sleepWhy.u2">
-                استلقِ على ظهرك، ثم ضع الوسادة <b>تحت الركبتين مباشرة</b> بحيث
-                تبقى الساقان مسترخيتين.
-              </li>
-              <li data-i18n="sleepWhy.u3">
-                تأكد أن الوسادة ثابتة ولا تتحرك أثناء النوم لضمان دعم مستمر.
-              </li>
-              <li data-i18n="sleepWhy.u4">
-                إذا كنت تعاني من آلام مزمنة في الظهر، يمكن استخدام
-                <b>وسادة طويلة</b> تمتد من تحت الركبتين إلى منتصف الساقين لراحة
-                أكبر.
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- using the phone -->
-    <section
-      class="slide"
-      data-label="الهاتف الذكي"
-      data-i18n-label="lbl.phone"
-    >
-      <div class="inner">
-        <div class="head">
-          <h2 class="rv" style="--i: 0" data-i18n="phone.title">
-            استخدام الهواتف والأجهزة الذكية
-          </h2>
-          <p class="when rv" style="--i: 1" data-i18n="phone.text">
-            حافظ على استقامة ظهرك ورقبتك، وارفع الهاتف إلى مستوى العين سواء كنت
-            جالساً أو واقفاً، وتجنب الانحناء للأمام. خذ فترات راحة كل نصف ساعة
-            لتحريك الظهر والرقبة وتخفيف التوتر العضلي.
-          </p>
-        </div>
-        <div class="media rv" style="--i: 1">
-          <img
-            src="../assets/BackErgo/using the phone sitting.jfif"
-            alt="صورة توضح استخدام الهاتف أثناء الجلوس"
-            data-i18n-alt="phone.alt1"
-          />
-        </div>
-        <div class="media rv" style="--i: 2">
-          <img
-            src="../assets/BackErgo/using the phone standing.jfif"
-            alt="صورة توضح استخدام الهاتف أثناء الوقوف"
-            data-i18n-alt="phone.alt2"
-          />
-        </div>
-      </div>
-    </section>
-
-    <!-- driving position -->
-    <section
-      class="slide alt flip"
-      data-label="السياقة"
-      data-i18n-label="lbl.driving"
-    >
-      <div class="inner one">
-        <h2 class="rv" style="--i: 0" data-i18n="driving.title">
-          وضعية الجلوس أثناء السياقة
-        </h2>
-        <div class="pic extrawide deco rv" style="--i: 1" data-ph="صورة كبيرة">
-          <img
-            src="../assets/BackErgo/driving positions final edit.png"
-            alt="صورة توضح وضعية الجلوس الصحيحة أثناء السياقة"
-            data-i18n-alt="driving.alt"
-          />
-        </div>
-        <p class="big-lead rv" style="--i: 2" data-i18n="driving.text">
-          اجلس بحيث يكون ظهرك ملاصقاً للمسند ورأسك على مستوى مسند الرأس، مع ثني
-          بسيط في الركبتين والمرفقين، وتجنب الانحناء للأمام أو الخلف. هذا الوضع
-          يحافظ على استقامة العمود الفقري ويقلل الضغط على الرقبة والظهر أثناء
-          السياقة.
-        </p>
-      </div>
-    </section>
-
-    <!-- laptop position -->
-    <section
-      class="slide"
-      data-label="الكمبيوتر المحمول"
-      data-i18n-label="lbl.laptop"
-    >
-      <div class="inner one">
-        <h2 class="rv" style="--i: 0" data-i18n="laptop.title">
-          وضعيات استخدام الكمبيوتر المحمول في المنزل
-        </h2>
-        <div class="pic wide deco rv" style="--i: 1" data-ph="صورة كبيرة">
-          <img
-            src="../assets/BackErgo/using a laptop.jfif"
-            alt="صورة توضح الجلوس الصحيح عند استخدام الكمبيوتر المحمول"
-            data-i18n-alt="laptop.alt"
-          />
-        </div>
-        <p class="big-lead rv" style="--i: 2" data-i18n="laptop.text">
-          احرص على الجلوس بظهر مستقيم وعدم الانحناء أثناء العمل على الكمبيوتر.
-          ضع الجهاز على طاولة مرتفعة أو ارفع مستواه باستخدام بعض الكتب لضمان
-          وضعية صحية ومريحة.
-        </p>
-      </div>
-    </section>
-
-    <!-- office sitting -->
-    <section
-      class="slide alt flip"
-      data-label="المكتب"
-      data-i18n-label="lbl.office"
-    >
-      <div class="inner">
-        <div class="head">
-          <h2 class="rv" style="--i: 0" data-i18n="office.title">
-            وضعية الجلوس في المكتب
-          </h2>
-        </div>
-        <div class="text">
-          <ul class="points">
-            <li class="rv" style="--i: 1" data-i18n="office.p1">
-              الكتف مسترخٍ
+  <!-- mattress tips (template E) -->
+  <section class="slide" data-label="تعليمات اختيار المرتبة" data-i18n-label="lbl.mattressTips">
+    <div class="inner one">
+      <h2 class="rv" style="--i: 0" data-i18n="tips.title">
+        اختر مرتبة السرير المناسبة حسب التعليمات الآتية
+      </h2>
+      <div class="compare">
+        <div class="col do rv" style="--i: 1">
+          <h3 data-i18n="tips.do">مواصفات المرتبة الجيدة</h3>
+          <ul>
+            <li data-i18n="tips.do1">
+              <b>دعم استقامة العمود الفقري:</b> تحافظ على المنحنى الطبيعي
+              للجسم وتوزع الوزن بالتساوي لمنع آلام الظهر.
             </li>
-            <li class="rv" style="--i: 2" data-i18n="office.p2">الظهر مسنود</li>
-            <li class="rv" style="--i: 3" data-i18n="office.p3">
-              الذراع مسنودة
+            <li data-i18n="tips.do2">
+              <b>الصلابة المتوسطة والمرونة:</b> توفر توازناً مثالياً بين
+              الراحة والدعم، فلا تكون شديدة الصلابة ولا شديدة الهبوط.
             </li>
-            <li class="rv" style="--i: 4" data-i18n="office.p4">الفخذ أفقي</li>
-            <li class="rv" style="--i: 5" data-i18n="office.p5">
-              القدم مسطحة على الأرض
+            <li data-i18n="tips.do3">
+              <b>تقليل نقل الحركة وعزل الاهتزاز:</b> تمنع انتقال الاهتزازات
+              عند حركة الشريك الآخر على السرير، مما يضمن نوماً متواصلاً.
             </li>
           </ul>
         </div>
-        <div class="media rv" style="--i: 2">
-          <img
-            src="../assets/BackErgo/Office ergonomics.jpg"
-            alt="وضعية الجلوس الصحيحة في المكتب"
-            data-i18n-alt="office.alt"
-          />
-        </div>
-      </div>
-    </section>
-
-    <!-- lifting from the ground -->
-    <section
-      class="slide"
-      data-label="رفع الأثقال"
-      data-i18n-label="lbl.lifting"
-    >
-      <div class="inner">
-        <div class="head">
-          <h2 class="rv" style="--i: 0" data-i18n="lifting.title">
-            الطريقة السليمة لرفع الأثقال
-          </h2>
-          <p class="when rv" style="--i: 1" data-i18n="lifting.lead">
-            لضمان سلامة العمود الفقري وتجنب الإصابات، تعتمد الطريقة السليمة لرفع
-            الأثقال من الأرض على الخطوات الأساسية التالية:
-          </p>
-        </div>
-        <div class="text">
-          <ul class="points">
-            <li class="rv" style="--i: 2" data-i18n="lifting.p1">
-              <b>الاقتراب وتثبيت القدمين:</b> قف قريباً جداً من الثقل مع
-              المباعدة بين قدميك بعرض الكتفين لتحقيق توازن ثابت.
+        <div class="col dont rv" style="--i: 2">
+          <h3 data-i18n="tips.dont">علامات المرتبة السيئة</h3>
+          <ul>
+            <li data-i18n="tips.dont1">
+              <b>الهبوط والتكتل الواضح:</b> وجود انخفاض أو غوص في المنتصف أو
+              الأطراف، مما يسبب التواء العمود الفقري أثناء النوم.
             </li>
-            <li class="rv" style="--i: 3" data-i18n="lifting.p2">
-              <b>ثني الركبتين واستقامة الظهر:</b> انزل لأسفل عن طريق ثني
-              الركبتين والوركين مع الحفاظ على استقامة الظهر وتجنب تقويسه.
+            <li data-i18n="tips.dont2">
+              <b>الصلابة المفرطة أو الليونة الزائدة:</b> الصلابة المفرطة تسبب
+              آلاماً في نقاط الضغط، والليونة الزائدة تحرم الجسم من الدعم
+              اللازم.
             </li>
-            <li class="rv" style="--i: 4" data-i18n="lifting.p3">
-              <b>إحكام القبضة وشد البطن:</b> أمسك الثقل بإحكام بكلتا يديك، وشد
-              عضلات بطنك لدعم أسفل الظهر قبل البدء بالرفع.
-            </li>
-            <li class="rv" style="--i: 5" data-i18n="lifting.p4">
-              <b>الرفع بقوة الساقين:</b> ادفع الأرض بقدميك وارفع الثقل تدريجياً
-              بالاعتماد على عضلات الساقين والفخذين وليس الظهر.
-            </li>
-            <li class="rv" style="--i: 6" data-i18n="lifting.p5">
-              <b>إبقاء الثقل قريباً وتجنب الالتفاف:</b> اجعل الثقل ملاصقاً
-              لجسمك، وحرّك قدميك بالكامل عند تغيير الاتجاه بدلاً من لفّ خصرك.
+            <li data-i18n="tips.dont3">
+              <b>الاضطرار للاستيقاظ بآلام مستمرة:</b> الشعور بتيبس في الظهر أو
+              خدر أو تعب عند الاستيقاظ، مما يدل على عدم كفاءة المرتبة.
             </li>
           </ul>
         </div>
-        <div class="media rv" style="--i: 2">
-          <img
-            src="../assets/BackErgo/lefting-lefting from ground.jpg"
-            alt="رفع الأثقال من الأرض"
-            data-i18n-alt="lifting.alt"
-          />
-        </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- carrying heavy objects -->
-    <section
-      class="slide alt flip"
-      data-label="حمل الأثقال"
-      data-i18n-label="lbl.carrying"
-    >
-      <div class="inner">
-        <div class="head">
-          <h2 class="rv" style="--i: 0" data-i18n="carrying.title">
-            الطريقة السليمة لحمل ونقل الأثقال
-          </h2>
-          <p class="when rv" style="--i: 1" data-i18n="carrying.lead">
-            للحفاظ على سلامة الظهر وتجنب الإصابات أثناء نقل الأغراض الثقيلة،
-            اتبع الخطوات الأساسية التالية:
-          </p>
-        </div>
-        <div class="text">
-          <ul class="points">
-            <li class="rv" style="--i: 2" data-i18n="carrying.p1">
-              <b>إبقاء الثقل ملاصقاً للجسم:</b> احمل الغرض قريباً جداً من صدرك
-              أو خصرك لتقليل الضغط على عضلات الظهر والذراعين.
+  <!-- sleeping position -->
+  <section class="slide alt flip" data-label="وضعيات النوم" data-i18n-label="lbl.sleep">
+    <div class="inner one">
+      <h2 class="rv" style="--i: 0" data-i18n="sleep.title">
+        وضعيات النوم الصحيحة
+      </h2>
+      <div class="pic wide deco rv" style="--i: 1" data-ph="صورة كبيرة">
+        <img src="../assets/BackErgo/sleeping position3.jfif" alt="صورة توضح وضعيات النوم الصحيحة"
+          data-i18n-alt="sleep.alt" />
+      </div>
+      <p class="big-lead rv" style="--i: 2" data-i18n="sleep.text">
+        وضع <b>وسادة</b> تحت الركبتين أثناء النوم يساعد على استقامة العمود
+        الفقري وتقليل الضغط على أسفل الظهر، مما يجعل النوم أكثر راحة
+        واستقراراً.
+      </p>
+    </div>
+  </section>
+
+  <!-- why the sleeping position helps -->
+  <section class="slide alt flip" data-label="فوائد الوضع" data-i18n-label="lbl.sleepWhy">
+    <div class="inner one">
+      <h2 class="rv" style="--i: 0" data-i18n="sleepWhy.title">
+        لماذا هذا الوضع مفيد؟
+      </h2>
+      <div class="compare">
+        <div class="col do rv" style="--i: 1">
+          <h3 data-i18n="sleepWhy.h1">فوائد هذا الوضع</h3>
+          <ul>
+            <li data-i18n="sleepWhy.b1">
+              <b>تقليل الضغط على أسفل الظهر:</b> رفع الركبتين قليلاً يخفف الشد
+              على العضلات القطنية ويمنح العمود الفقري وضعاً طبيعياً.
             </li>
-            <li class="rv" style="--i: 3" data-i18n="carrying.p2">
-              <b>الحفاظ على استقامة الظهر:</b> أبقِ ظهرك مستقيماً وكتفيك مشدودين
-              للخلف، وتجنب الانحناء للأمام أو الميل للخلف أثناء المشي.
+            <li data-i18n="sleepWhy.b2">
+              <b>تحسين الدورة الدموية:</b> يساعد هذا الوضع على تدفق الدم
+              بسلاسة في الساقين، خصوصاً لمن يعانون من التورم أو التعب.
             </li>
-            <li class="rv" style="--i: 4" data-i18n="carrying.p3">
-              <b>المشي بخطوات ثابتة ومتزنة:</b> تحرك ببطء وهدوء مع التأكد من
-              وضوح الرؤية أمامك وخلو المسار من العوائق.
-            </li>
-            <li class="rv" style="--i: 5" data-i18n="carrying.p4">
-              <b>تجنب الالتفاف بالخصر:</b> عند الرغبة في تغيير الاتجاه، استدر
-              بتحريك قدميك وجسمك بالكامل بدلاً من لوي الجذع.
-            </li>
-            <li class="rv" style="--i: 6" data-i18n="carrying.p5">
-              <b>الإنزال بنفس طريقة الرفع:</b> عند الوصول، ضع الثقل بثني
-              الركبتين والحفاظ على استقامة الظهر، ولا ترمِه فجأة.
+            <li data-i18n="sleepWhy.b3">
+              <b>تخفيف التوتر العضلي:</b> يساعد على استرخاء عضلات الساقين
+              والوركين، مما يقلل من التشنجات أثناء النوم.
             </li>
           </ul>
         </div>
-        <div class="media rv" style="--i: 2">
-          <img
-            src="../assets/BackErgo/lefting-carring a box.jpg"
-            alt="حمل الأثقال"
-            data-i18n-alt="carrying.alt"
-          />
+        <div class="col do rv" style="--i: 2">
+          <h3 data-i18n="sleepWhy.h2">كيفية استخدام الوسادة بشكل صحيح</h3>
+          <ul>
+            <li data-i18n="sleepWhy.u1">
+              اختر <b>وسادة متوسطة الارتفاع</b> بحيث ترفع الركبتين دون أن تسبب
+              انحناءً زائداً.
+            </li>
+            <li data-i18n="sleepWhy.u2">
+              استلقِ على ظهرك، ثم ضع الوسادة <b>تحت الركبتين مباشرة</b> بحيث
+              تبقى الساقان مسترخيتين.
+            </li>
+            <li data-i18n="sleepWhy.u3">
+              تأكد أن الوسادة ثابتة ولا تتحرك أثناء النوم لضمان دعم مستمر.
+            </li>
+            <li data-i18n="sleepWhy.u4">
+              إذا كنت تعاني من آلام مزمنة في الظهر، يمكن استخدام
+              <b>وسادة طويلة</b> تمتد من تحت الركبتين إلى منتصف الساقين لراحة
+              أكبر.
+            </li>
+          </ul>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- transferring between two tables -->
-    <section
-      class="slide"
-      data-label="نقل الأثقال"
-      data-i18n-label="lbl.transfer"
-    >
-      <div class="inner">
-        <div class="head">
-          <h2 class="rv" style="--i: 0" data-i18n="transfer.title">
-            الطريقة السليمة لنقل الأثقال بين طاولتين
-          </h2>
-          <p class="when rv" style="--i: 1" data-i18n="transfer.text">
-            الطريقة الصحيحة لنقل غرض ثقيل بين طاولتين متقاربتين هي الاستدارة
-            بجسمك وقدميك بالكامل نحو الجهة الأخرى، أما الطريقة الخاطئة فهي تثبيت
-            القدمين ولفّ الظهر أثناء النقل.
-          </p>
-        </div>
-        <div class="media rv" style="--i: 1">
-          <img
-            src="../assets/BackErgo/lefting-transferring a box right.jpg"
-            alt="الطريقة الصحيحة لنقل الأثقال بين طاولتين"
-            data-i18n-alt="transfer.alt1"
-          />
-        </div>
-        <div class="media rv" style="--i: 2">
-          <img
-            src="../assets/BackErgo/lefting-transferring a box wrong.jpg"
-            alt="الطريقة الخاطئة لنقل الأثقال بين طاولتين"
-            data-i18n-alt="transfer.alt2"
-          />
-        </div>
+  <!-- using the phone -->
+  <section class="slide" data-label="الهاتف الذكي" data-i18n-label="lbl.phone">
+    <div class="inner">
+      <div class="head">
+        <h2 class="rv" style="--i: 0" data-i18n="phone.title">
+          استخدام الهواتف والأجهزة الذكية
+        </h2>
+        <p class="when rv" style="--i: 1" data-i18n="phone.text">
+          حافظ على استقامة ظهرك ورقبتك، وارفع الهاتف إلى مستوى العين سواء كنت
+          جالساً أو واقفاً، وتجنب الانحناء للأمام. خذ فترات راحة كل نصف ساعة
+          لتحريك الظهر والرقبة وتخفيف التوتر العضلي.
+        </p>
       </div>
-    </section>
+      <div class="media rv" style="--i: 1">
+        <img src="../assets/BackErgo/using the phone sitting.jfif" alt="صورة توضح استخدام الهاتف أثناء الجلوس"
+          data-i18n-alt="phone.alt1" />
+      </div>
+      <div class="media rv" style="--i: 2">
+        <img src="../assets/BackErgo/using the phone standing.jfif" alt="صورة توضح استخدام الهاتف أثناء الوقوف"
+          data-i18n-alt="phone.alt2" />
+      </div>
+    </div>
+  </section>
 
-    <!-- the footer page (shared) -->
-    <div data-phc="footer"></div>
+  <!-- driving position -->
+  <section class="slide alt flip" data-label="السياقة" data-i18n-label="lbl.driving">
+    <div class="inner one">
+      <h2 class="rv" style="--i: 0" data-i18n="driving.title">
+        وضعية الجلوس أثناء السياقة
+      </h2>
+      <div class="pic extrawide deco rv" style="--i: 1" data-ph="صورة كبيرة">
+        <img src="../assets/BackErgo/driving positions final edit.png"
+          alt="صورة توضح وضعية الجلوس الصحيحة أثناء السياقة" data-i18n-alt="driving.alt" />
+      </div>
+      <p class="big-lead rv" style="--i: 2" data-i18n="driving.text">
+        اجلس بحيث يكون ظهرك ملاصقاً للمسند ورأسك على مستوى مسند الرأس، مع ثني
+        بسيط في الركبتين والمرفقين، وتجنب الانحناء للأمام أو الخلف. هذا الوضع
+        يحافظ على استقامة العمود الفقري ويقلل الضغط على الرقبة والظهر أثناء
+        السياقة.
+      </p>
+    </div>
+  </section>
 
-    <script>
-      /* page translations: key names follow the pattern  section.element  (e.g. lifting.p3, phone.alt1, sleepWhy.u2) */
-      window.PAGE_T = {
-        en: {
-          "mattress.title": "Choosing the Right Mattress",
-          "mattress.alt": "Choosing the right mattress",
-          "tips.title":
-            "Choose the right mattress by following these guidelines",
-          "tips.do": "Features of a good mattress",
-          "tips.do1":
-            "<b>Supports spinal alignment:</b> It maintains the body's natural curve and distributes weight evenly to help prevent back pain.",
-          "tips.do2":
-            "<b>Medium firmness and flexibility:</b> It offers an ideal balance between comfort and support, being neither too hard nor too soft.",
-          "tips.do3":
-            "<b>Reduced motion transfer and vibration isolation:</b> It prevents vibrations from passing across when your partner moves on the bed, ensuring uninterrupted sleep.",
-          "tips.dont": "Signs of a bad mattress",
-          "tips.dont1":
-            "<b>Obvious sagging and lumps:</b> A dip or sink in the middle or at the edges, which twists the spine during sleep.",
-          "tips.dont2":
-            "<b>Excessive firmness or softness:</b> Too much firmness causes pain at pressure points, and too much softness deprives the body of the support it needs.",
-          "tips.dont3":
-            "<b>Waking up with persistent pain:</b> Feeling stiffness in the back, numbness or tiredness on waking, which shows the mattress is not doing its job.",
-          "lbl.mattress": "Right mattress",
-          "lbl.mattressTips": "Mattress tips",
-          "doc.title": "Towards a Healthy Back | Primary Healthcare Centres",
-          "hero.title": "Towards a Healthy Back",
-          "lbl.sleep": "Sleeping positions",
-          "lbl.sleepWhy": "Benefits",
-          "lbl.phone": "Smartphone",
-          "lbl.driving": "Driving",
-          "lbl.laptop": "Laptop",
-          "lbl.office": "Office",
-          "lbl.lifting": "Lifting",
-          "lbl.carrying": "Carrying",
-          "lbl.transfer": "Moving loads",
-          "sleep.title": "Correct Sleeping Positions",
-          "sleep.alt": "Image showing correct sleeping positions",
-          "sleep.text":
-            "Placing a <b>pillow</b> under your knees while sleeping helps keep the spine straight and reduces pressure on the lower back, making sleep more comfortable and stable.",
-          "sleepWhy.title": "Why Is This Position Helpful?",
-          "sleepWhy.h1": "Benefits of this position",
-          "sleepWhy.b1":
-            "<b>Reduces pressure on the lower back:</b> Raising the knees slightly eases the strain on the lumbar muscles and puts the spine in a natural position.",
-          "sleepWhy.b2":
-            "<b>Improves blood circulation:</b> This position helps blood flow smoothly in the legs, especially for people who suffer from swelling or tiredness.",
-          "sleepWhy.b3":
-            "<b>Eases muscle tension:</b> It helps the leg and hip muscles relax, which reduces cramps during sleep.",
-          "sleepWhy.h2": "How to use the pillow correctly",
-          "sleepWhy.u1":
-            "Choose a <b>medium-height pillow</b> that raises your knees without causing excessive bending.",
-          "sleepWhy.u2":
-            "Lie on your back, then place the pillow <b>directly under your knees</b> so that your legs stay relaxed.",
-          "sleepWhy.u3":
-            "Make sure the pillow is stable and does not move during sleep, to ensure continuous support.",
-          "sleepWhy.u4":
-            "If you have chronic back pain, you can use a <b>long pillow</b> that extends from under the knees to the middle of the calves for greater comfort.",
-          "phone.title": "Using Phones and Smart Devices",
-          "phone.text":
-            "Keep your back and neck straight and raise the phone to eye level, whether you are sitting or standing, and avoid bending forward. Take a break every half hour to move your back and neck and ease muscle tension.",
-          "phone.alt1": "Image showing phone use while sitting",
-          "phone.alt2": "Image showing phone use while standing",
-          "driving.title": "Sitting Position While Driving",
-          "driving.alt": "Image showing the correct driving position",
-          "driving.text":
-            "Sit with your back flat against the backrest and your head level with the headrest, with a slight bend in your knees and elbows, and avoid leaning forward or backward. This position keeps the spine straight and reduces pressure on the neck and back while driving.",
-          "laptop.title": "Laptop Positions at Home",
-          "laptop.alt":
-            "Image showing correct sitting posture when using a laptop",
-          "laptop.text":
-            "Make sure to sit with a straight back and avoid slouching while working on the computer. Place the device on a raised table or raise it using a few books to ensure a healthy and comfortable position.",
-          "office.title": "Sitting Position at the Office",
-          "office.p1": "Shoulders relaxed",
-          "office.p2": "Back supported",
-          "office.p3": "Arms supported",
-          "office.p4": "Thighs horizontal",
-          "office.p5": "Feet flat on the floor",
-          "office.alt": "Correct sitting position at the office",
-          "lifting.title": "The Correct Way to Lift Heavy Objects",
-          "lifting.lead":
-            "To protect your spine and avoid injury, the correct way to lift heavy objects from the floor relies on the following basic steps:",
-          "lifting.p1":
-            "<b>Get close and set your feet:</b> Stand very close to the load with your feet shoulder-width apart for a stable balance.",
-          "lifting.p2":
-            "<b>Bend your knees and keep your back straight:</b> Lower yourself by bending your knees and hips while keeping your back straight and avoiding rounding it.",
-          "lifting.p3":
-            "<b>Grip firmly and tighten your abdomen:</b> Hold the load firmly with both hands and tighten your abdominal muscles to support your lower back before you start lifting.",
-          "lifting.p4":
-            "<b>Lift with your legs:</b> Push against the floor with your feet and lift the load gradually, relying on your leg and thigh muscles rather than your back.",
-          "lifting.p5":
-            "<b>Keep the load close and avoid twisting:</b> Keep the load against your body, and move your feet completely when changing direction instead of twisting your waist.",
-          "lifting.alt": "Lifting a heavy object from the floor",
-          "carrying.title": "The Correct Way to Carry and Move Heavy Objects",
-          "carrying.lead":
-            "To protect your back and avoid injury while moving heavy items, follow these basic steps:",
-          "carrying.p1":
-            "<b>Keep the load close to your body:</b> Carry the item very close to your chest or waist to reduce the strain on your back and arm muscles.",
-          "carrying.p2":
-            "<b>Keep your back straight:</b> Keep your back straight and your shoulders pulled back, and avoid bending forward or leaning backward while walking.",
-          "carrying.p3":
-            "<b>Walk with steady, balanced steps:</b> Move slowly and calmly, making sure you can see clearly ahead and the path is free of obstacles.",
-          "carrying.p4":
-            "<b>Avoid twisting at the waist:</b> When you want to change direction, turn by moving your feet and your whole body instead of twisting your torso.",
-          "carrying.p5":
-            "<b>Lower the load the same way you lifted it:</b> When you arrive, set the load down by bending your knees and keeping your back straight, and do not drop it suddenly.",
-          "carrying.alt": "Carrying a heavy object",
-          "transfer.title":
-            "The Correct Way to Move Heavy Objects Between Two Tables",
-          "transfer.text":
-            "The correct way to move a heavy item between two nearby tables is to turn your whole body and feet toward the other side. The wrong way is to keep your feet fixed and twist your back during the move.",
-          "transfer.alt1":
-            "The correct way to move heavy objects between two tables",
-          "transfer.alt2":
-            "The wrong way to move heavy objects between two tables",
-        },
-        hi: {
-          "mattress.title": "सही गद्दे का चुनाव",
-          "mattress.alt": "सही गद्दे का चुनाव",
-          "tips.title": "इन निर्देशों के अनुसार सही गद्दा चुनें",
-          "tips.do": "अच्छे गद्दे की विशेषताएँ",
-          "tips.do1":
-            "<b>रीढ़ की सीध में सहारा:</b> यह शरीर के प्राकृतिक वक्र को बनाए रखता है और वज़न को समान रूप से बाँटता है, जिससे पीठ दर्द से बचाव होता है।",
-          "tips.do2":
-            "<b>मध्यम कठोरता और लचीलापन:</b> यह आराम और सहारे के बीच आदर्श संतुलन देता है; न बहुत सख़्त, न बहुत धँसने वाला।",
-          "tips.do3":
-            "<b>हलचल का कम संचरण और कंपन से अलगाव:</b> बिस्तर पर साथी के हिलने पर कंपन आप तक नहीं पहुँचते, जिससे नींद निर्बाध रहती है।",
-          "tips.dont": "खराब गद्दे के संकेत",
-          "tips.dont1":
-            "<b>स्पष्ट धँसाव और गाँठें:</b> बीच में या किनारों पर गड्ढा या धँसाव, जिससे सोते समय रीढ़ मुड़ जाती है।",
-          "tips.dont2":
-            "<b>अत्यधिक कठोरता या नरमी:</b> अधिक कठोरता से दबाव वाले बिंदुओं पर दर्द होता है, और अधिक नरमी से शरीर को ज़रूरी सहारा नहीं मिल पाता।",
-          "tips.dont3":
-            "<b>जागने पर लगातार दर्द:</b> उठते समय पीठ में अकड़न, सुन्नपन या थकान महसूस होना, जो इस बात का संकेत है कि गद्दा उपयुक्त नहीं है।",
-          "lbl.mattress": "सही गद्दा",
-          "lbl.mattressTips": "गद्दा चुनने के निर्देश",
-          "doc.title": "स्वस्थ पीठ की ओर | प्राथमिक स्वास्थ्य देखभाल केंद्र",
-          "hero.title": "स्वस्थ पीठ की ओर",
-          "lbl.sleep": "सोने की मुद्रा",
-          "lbl.sleepWhy": "लाभ",
-          "lbl.phone": "स्मार्टफ़ोन",
-          "lbl.driving": "गाड़ी चलाना",
-          "lbl.laptop": "लैपटॉप",
-          "lbl.office": "ऑफ़िस",
-          "lbl.lifting": "वज़न उठाना",
-          "lbl.carrying": "सामान ले जाना",
-          "lbl.transfer": "सामान स्थानांतरित करना",
-          "sleep.title": "सोने की सही मुद्राएँ",
-          "sleep.alt": "सोने की सही मुद्राएँ दर्शाने वाली तस्वीर",
-          "sleep.text":
-            "सोते समय घुटनों के नीचे <b>तकिया</b> रखने से रीढ़ सीधी रहती है और कमर के निचले हिस्से पर दबाव कम होता है, जिससे नींद अधिक आरामदायक और स्थिर होती है।",
-          "sleepWhy.title": "यह मुद्रा लाभदायक क्यों है?",
-          "sleepWhy.h1": "इस मुद्रा के लाभ",
-          "sleepWhy.b1":
-            "<b>कमर के निचले हिस्से पर दबाव कम करना:</b> घुटनों को थोड़ा ऊपर उठाने से कमर की मांसपेशियों का खिंचाव घटता है और रीढ़ को प्राकृतिक स्थिति मिलती है।",
-          "sleepWhy.b2":
-            "<b>रक्त संचार में सुधार:</b> यह मुद्रा पैरों में रक्त के सुचारु प्रवाह में मदद करती है, खासकर उन लोगों के लिए जिन्हें सूजन या थकान की शिकायत रहती है।",
-          "sleepWhy.b3":
-            "<b>मांसपेशियों का तनाव कम करना:</b> यह पैरों और कूल्हों की मांसपेशियों को शिथिल करने में मदद करती है, जिससे सोते समय ऐंठन कम होती है।",
-          "sleepWhy.h2": "तकिये का सही उपयोग कैसे करें",
-          "sleepWhy.u1":
-            "<b>मध्यम ऊँचाई का तकिया</b> चुनें, जो घुटनों को उठाए लेकिन अत्यधिक मोड़ न पैदा करे।",
-          "sleepWhy.u2":
-            "पीठ के बल लेटें, फिर तकिये को <b>सीधे घुटनों के नीचे</b> रखें ताकि दोनों पैर शिथिल रहें।",
-          "sleepWhy.u3":
-            "सुनिश्चित करें कि तकिया स्थिर रहे और सोते समय हिले नहीं, ताकि लगातार सहारा मिलता रहे।",
-          "sleepWhy.u4":
-            "यदि आपको पीठ में पुराना दर्द रहता है, तो अधिक आराम के लिए घुटनों के नीचे से पिंडलियों के बीच तक फैला <b>लंबा तकिया</b> इस्तेमाल किया जा सकता है।",
-          "phone.title": "फ़ोन और स्मार्ट उपकरणों का उपयोग",
-          "phone.text":
-            "अपनी पीठ और गर्दन को सीधा रखें और फ़ोन को आँखों के स्तर तक उठाएँ, चाहे आप बैठे हों या खड़े, और आगे झुकने से बचें। पीठ और गर्दन को हिलाने-डुलाने और मांसपेशियों का तनाव कम करने के लिए हर आधे घंटे में विराम लें।",
-          "phone.alt1": "बैठकर फ़ोन इस्तेमाल करने को दर्शाने वाली तस्वीर",
-          "phone.alt2": "खड़े होकर फ़ोन इस्तेमाल करने को दर्शाने वाली तस्वीर",
-          "driving.title": "गाड़ी चलाते समय बैठने की सही मुद्रा",
-          "driving.alt": "गाड़ी चलाते समय सही मुद्रा दर्शाने वाली तस्वीर",
-          "driving.text":
-            "इस तरह बैठें कि आपकी पीठ सीट के सहारे से सटी हो और सिर हेडरेस्ट के स्तर पर हो, घुटनों और कोहनियों में हल्का मोड़ रहे, और आगे या पीछे झुकने से बचें। यह मुद्रा रीढ़ को सीधा रखती है और गाड़ी चलाते समय गर्दन और पीठ पर दबाव कम करती है।",
-          "laptop.title": "घर पर लैपटॉप इस्तेमाल करने की सही मुद्राएँ",
-          "laptop.alt":
-            "लैपटॉप इस्तेमाल करते समय सही बैठने की मुद्रा दर्शाने वाली तस्वीर",
-          "laptop.text":
-            "कंप्यूटर पर काम करते समय पीठ सीधी रखकर बैठें और झुकने से बचें। स्वस्थ और आरामदायक मुद्रा के लिए डिवाइस को ऊँची मेज़ पर रखें या कुछ किताबों के सहारे ऊँचा कर लें।",
-          "office.title": "ऑफ़िस में बैठने की सही मुद्रा",
-          "office.p1": "कंधे शिथिल",
-          "office.p2": "पीठ को सहारा",
-          "office.p3": "बाँहों को सहारा",
-          "office.p4": "जाँघें क्षैतिज",
-          "office.p5": "पैर ज़मीन पर सपाट",
-          "office.alt": "ऑफ़िस में बैठने की सही मुद्रा",
-          "lifting.title": "भारी वस्तुओं को उठाने का सही तरीका",
-          "lifting.lead":
-            "रीढ़ की सुरक्षा और चोट से बचाव के लिए, भारी वस्तुओं को ज़मीन से उठाने का सही तरीका इन बुनियादी चरणों पर आधारित है:",
-          "lifting.p1":
-            "<b>पास आएँ और पैर जमाएँ:</b> वस्तु के बहुत पास खड़े हों और स्थिर संतुलन के लिए पैरों को कंधों की चौड़ाई के बराबर फैलाएँ।",
-          "lifting.p2":
-            "<b>घुटने मोड़ें और पीठ सीधी रखें:</b> घुटनों और कूल्हों को मोड़कर नीचे आएँ, पीठ को सीधा रखें और उसे गोल करने से बचें।",
-          "lifting.p3":
-            "<b>मज़बूत पकड़ और पेट को कसें:</b> वस्तु को दोनों हाथों से मज़बूती से पकड़ें और उठाना शुरू करने से पहले कमर के निचले हिस्से को सहारा देने के लिए पेट की मांसपेशियों को कसें।",
-          "lifting.p4":
-            "<b>पैरों की ताकत से उठाएँ:</b> पैरों से ज़मीन को दबाएँ और पीठ की बजाय पैरों और जाँघों की मांसपेशियों के सहारे वस्तु को धीरे-धीरे उठाएँ।",
-          "lifting.p5":
-            "<b>वस्तु को पास रखें और मुड़ने से बचें:</b> वस्तु को अपने शरीर से सटाकर रखें, और दिशा बदलते समय कमर को घुमाने के बजाय पैरों को पूरी तरह घुमाएँ।",
-          "lifting.alt": "भारी वस्तु को ज़मीन से उठाना",
-          "carrying.title": "भारी वस्तुओं को ले जाने का सही तरीका",
-          "carrying.lead":
-            "भारी सामान ले जाते समय पीठ की सुरक्षा और चोट से बचाव के लिए इन बुनियादी चरणों का पालन करें:",
-          "carrying.p1":
-            "<b>वस्तु को शरीर से सटाकर रखें:</b> पीठ और बाँहों की मांसपेशियों पर दबाव घटाने के लिए सामान को अपनी छाती या कमर के बहुत पास रखकर उठाएँ।",
-          "carrying.p2":
-            "<b>पीठ को सीधा रखें:</b> पीठ को सीधा और कंधों को पीछे की ओर खिंचा हुआ रखें, और चलते समय आगे झुकने या पीछे की ओर झुकने से बचें।",
-          "carrying.p3":
-            "<b>स्थिर और संतुलित क़दमों से चलें:</b> धीरे और शांति से चलें, और सुनिश्चित करें कि सामने साफ़ दिखाई दे और रास्ता बाधाओं से मुक्त हो।",
-          "carrying.p4":
-            "<b>कमर से मुड़ने से बचें:</b> दिशा बदलनी हो तो धड़ को मरोड़ने के बजाय पैरों और पूरे शरीर को घुमाकर मुड़ें।",
-          "carrying.p5":
-            "<b>उतारते समय भी वही तरीका अपनाएँ:</b> पहुँचने पर घुटनों को मोड़कर और पीठ को सीधा रखकर सामान को नीचे रखें, और उसे अचानक न पटकें।",
-          "carrying.alt": "भारी वस्तु को ले जाना",
-          "transfer.title": "दो मेज़ों के बीच भारी वस्तु ले जाने का सही तरीका",
-          "transfer.text":
-            "दो पास-पास रखी मेज़ों के बीच भारी वस्तु ले जाने का सही तरीका है कि आप पूरे शरीर और पैरों के साथ दूसरी ओर घूमें। गलत तरीका है पैरों को जमाए रखकर ले जाते समय पीठ को मरोड़ना।",
-          "transfer.alt1": "दो मेज़ों के बीच भारी वस्तु ले जाने का सही तरीका",
-          "transfer.alt2": "दो मेज़ों के बीच भारी वस्तु ले जाने का गलत तरीका",
-        },
-        ur: {
-          "mattress.title": "مناسب گدے کا انتخاب",
-          "mattress.alt": "مناسب گدے کا انتخاب",
-          "tips.title": "ان ہدایات کے مطابق مناسب گدا منتخب کریں",
-          "tips.do": "اچھے گدے کی خصوصیات",
-          "tips.do1":
-            "<b>ریڑھ کی ہڈی کی سیدھ میں سہارا:</b> یہ جسم کے قدرتی خم کو برقرار رکھتا ہے اور وزن کو یکساں طور پر تقسیم کرتا ہے تاکہ پیٹھ کے درد سے بچاؤ ہو۔",
-          "tips.do2":
-            "<b>درمیانی سختی اور لچک:</b> یہ آرام اور سہارے کے درمیان مثالی توازن فراہم کرتا ہے، نہ بہت سخت اور نہ بہت دھنسنے والا۔",
-          "tips.do3":
-            "<b>حرکت کی منتقلی میں کمی اور تھرتھراہٹ سے تحفظ:</b> بستر پر ساتھی کے ہلنے سے پیدا ہونے والی تھرتھراہٹ منتقل نہیں ہوتی، جس سے نیند بلا رکاوٹ جاری رہتی ہے۔",
-          "tips.dont": "خراب گدے کی علامات",
-          "tips.dont1":
-            "<b>نمایاں دھنساؤ اور گانٹھیں:</b> درمیان یا کناروں میں گڑھا یا دھنساؤ، جس سے سوتے وقت ریڑھ کی ہڈی ٹیڑھی ہو جاتی ہے۔",
-          "tips.dont2":
-            "<b>حد سے زیادہ سختی یا نرمی:</b> زیادہ سختی دباؤ کے مقامات پر درد پیدا کرتی ہے، اور زیادہ نرمی جسم کو ضروری سہارے سے محروم کر دیتی ہے۔",
-          "tips.dont3":
-            "<b>جاگنے پر مسلسل درد:</b> اٹھتے وقت پیٹھ میں اکڑاہٹ، سن ہونے کا احساس یا تھکن محسوس ہونا، جو اس بات کی علامت ہے کہ گدا مناسب نہیں۔",
-          "lbl.mattress": "مناسب گدا",
-          "lbl.mattressTips": "گدا منتخب کرنے کی ہدایات",
-          "doc.title": "صحت مند پیٹھ کی طرف | بنیادی صحت کی دیکھ بھال کے مراکز",
-          "hero.title": "صحت مند پیٹھ کی طرف",
-          "lbl.sleep": "سونے کی حالت",
-          "lbl.sleepWhy": "فوائد",
-          "lbl.phone": "سمارٹ فون",
-          "lbl.driving": "گاڑی چلانا",
-          "lbl.laptop": "لیپ ٹاپ",
-          "lbl.office": "دفتر",
-          "lbl.lifting": "وزن اٹھانا",
-          "lbl.carrying": "سامان لے جانا",
-          "lbl.transfer": "سامان منتقل کرنا",
-          "sleep.title": "سونے کی درست حالتیں",
-          "sleep.alt": "سونے کی درست حالتیں دکھانے والی تصویر",
-          "sleep.text":
-            "سوتے وقت گھٹنوں کے نیچے <b>تکیہ</b> رکھنے سے ریڑھ کی ہڈی سیدھی رہتی ہے اور کمر کے نچلے حصے پر دباؤ کم ہوتا ہے، جس سے نیند زیادہ آرام دہ اور پرسکون ہوتی ہے۔",
-          "sleepWhy.title": "یہ حالت مفید کیوں ہے؟",
-          "sleepWhy.h1": "اس حالت کے فوائد",
-          "sleepWhy.b1":
-            "<b>کمر کے نچلے حصے پر دباؤ میں کمی:</b> گھٹنوں کو ذرا اوپر اٹھانے سے کمر کے پٹھوں کا کھنچاؤ کم ہوتا ہے اور ریڑھ کی ہڈی کو قدرتی حالت ملتی ہے۔",
-          "sleepWhy.b2":
-            "<b>خون کی گردش میں بہتری:</b> یہ حالت ٹانگوں میں خون کے ہموار بہاؤ میں مدد دیتی ہے، خاص طور پر ان لوگوں کے لیے جنہیں سوجن یا تھکن کی شکایت رہتی ہے۔",
-          "sleepWhy.b3":
-            "<b>پٹھوں کے تناؤ میں کمی:</b> یہ ٹانگوں اور کولھوں کے پٹھوں کو ڈھیلا کرنے میں مدد دیتی ہے، جس سے نیند کے دوران اینٹھن کم ہوتی ہے۔",
-          "sleepWhy.h2": "تکیے کا درست استعمال کیسے کریں",
-          "sleepWhy.u1":
-            "<b>درمیانی اونچائی کا تکیہ</b> منتخب کریں جو گھٹنوں کو اٹھائے مگر ضرورت سے زیادہ خم پیدا نہ کرے۔",
-          "sleepWhy.u2":
-            "پیٹھ کے بل لیٹیں، پھر تکیے کو <b>عین گھٹنوں کے نیچے</b> رکھیں تاکہ دونوں ٹانگیں ڈھیلی رہیں۔",
-          "sleepWhy.u3":
-            "یقینی بنائیں کہ تکیہ مستحکم رہے اور نیند کے دوران نہ ہلے تاکہ مسلسل سہارا ملتا رہے۔",
-          "sleepWhy.u4":
-            "اگر آپ کو پیٹھ میں دائمی درد رہتا ہے تو زیادہ آرام کے لیے گھٹنوں کے نیچے سے پنڈلیوں کے درمیان تک پھیلا ہوا <b>لمبا تکیہ</b> استعمال کیا جا سکتا ہے۔",
-          "phone.title": "فون اور سمارٹ آلات کا استعمال",
-          "phone.text":
-            "اپنی پیٹھ اور گردن کو سیدھا رکھیں اور فون کو آنکھوں کی سطح تک اٹھائیں، چاہے آپ بیٹھے ہوں یا کھڑے، اور آگے جھکنے سے بچیں۔ پیٹھ اور گردن کو حرکت دینے اور پٹھوں کا تناؤ کم کرنے کے لیے ہر آدھے گھنٹے بعد وقفہ لیں۔",
-          "phone.alt1": "بیٹھ کر فون استعمال کرنے کو دکھانے والی تصویر",
-          "phone.alt2": "کھڑے ہو کر فون استعمال کرنے کو دکھانے والی تصویر",
-          "driving.title": "گاڑی چلاتے وقت بیٹھنے کی درست حالت",
-          "driving.alt": "گاڑی چلاتے وقت درست حالت دکھانے والی تصویر",
-          "driving.text":
-            "اس طرح بیٹھیں کہ آپ کی پیٹھ سیٹ کی ٹیک سے لگی ہو اور سر ہیڈ ریسٹ کی سطح پر ہو، گھٹنوں اور کہنیوں میں ہلکا سا خم رہے، اور آگے یا پیچھے جھکنے سے بچیں۔ یہ حالت ریڑھ کی ہڈی کو سیدھا رکھتی ہے اور گاڑی چلاتے وقت گردن اور پیٹھ پر دباؤ کم کرتی ہے۔",
-          "laptop.title": "گھر پر لیپ ٹاپ استعمال کرنے کی درست حالتیں",
-          "laptop.alt":
-            "لیپ ٹاپ استعمال کرتے وقت بیٹھنے کی درست حالت دکھانے والی تصویر",
-          "laptop.text":
-            "کمپیوٹر پر کام کرتے وقت پیٹھ سیدھی رکھ کر بیٹھیں اور جھکنے سے بچیں۔ صحت مند اور آرام دہ حالت کے لیے آلے کو اونچی میز پر رکھیں یا چند کتابوں کی مدد سے اونچا کر لیں۔",
-          "office.title": "دفتر میں بیٹھنے کی درست حالت",
-          "office.p1": "کندھے ڈھیلے",
-          "office.p2": "پیٹھ کو سہارا",
-          "office.p3": "بازوؤں کو سہارا",
-          "office.p4": "رانیں افقی",
-          "office.p5": "پاؤں زمین پر سیدھے",
-          "office.alt": "دفتر میں بیٹھنے کی درست حالت",
-          "lifting.title": "بھاری چیزیں اٹھانے کا درست طریقہ",
-          "lifting.lead":
-            "ریڑھ کی ہڈی کی حفاظت اور چوٹ سے بچاؤ کے لیے، بھاری چیزوں کو زمین سے اٹھانے کا درست طریقہ درج ذیل بنیادی مراحل پر مبنی ہے:",
-          "lifting.p1":
-            "<b>قریب آئیں اور پاؤں جمائیں:</b> بھاری چیز کے بہت قریب کھڑے ہوں اور مستحکم توازن کے لیے پاؤں کو کندھوں کی چوڑائی کے برابر کھولیں۔",
-          "lifting.p2":
-            "<b>گھٹنے موڑیں اور پیٹھ سیدھی رکھیں:</b> گھٹنوں اور کولھوں کو موڑ کر نیچے آئیں، پیٹھ کو سیدھا رکھیں اور اسے گول کرنے سے بچیں۔",
-          "lifting.p3":
-            "<b>مضبوط گرفت اور پیٹ کو کسیں:</b> بھاری چیز کو دونوں ہاتھوں سے مضبوطی سے پکڑیں اور اٹھانا شروع کرنے سے پہلے کمر کے نچلے حصے کو سہارا دینے کے لیے پیٹ کے پٹھوں کو کسیں۔",
-          "lifting.p4":
-            "<b>ٹانگوں کی طاقت سے اٹھائیں:</b> پاؤں سے زمین کو دبائیں اور پیٹھ کے بجائے ٹانگوں اور رانوں کے پٹھوں کے سہارے بھاری چیز کو آہستہ آہستہ اٹھائیں۔",
-          "lifting.p5":
-            "<b>چیز کو قریب رکھیں اور مڑنے سے بچیں:</b> بھاری چیز کو اپنے جسم سے لگا کر رکھیں، اور سمت بدلتے وقت کمر کو گھمانے کے بجائے پاؤں کو پوری طرح گھمائیں۔",
-          "lifting.alt": "بھاری چیز کو زمین سے اٹھانا",
-          "carrying.title": "بھاری چیزیں اٹھا کر لے جانے کا درست طریقہ",
-          "carrying.lead":
-            "بھاری سامان لے جاتے وقت پیٹھ کی حفاظت اور چوٹ سے بچاؤ کے لیے درج ذیل بنیادی مراحل پر عمل کریں:",
-          "carrying.p1":
-            "<b>بھاری چیز کو جسم سے لگا کر رکھیں:</b> پیٹھ اور بازوؤں کے پٹھوں پر دباؤ کم کرنے کے لیے سامان کو اپنے سینے یا کمر کے بہت قریب رکھ کر اٹھائیں۔",
-          "carrying.p2":
-            "<b>پیٹھ کو سیدھا رکھیں:</b> پیٹھ کو سیدھا اور کندھوں کو پیچھے کی طرف کھنچا ہوا رکھیں، اور چلتے وقت آگے جھکنے یا پیچھے کی طرف جھکنے سے بچیں۔",
-          "carrying.p3":
-            "<b>مستحکم اور متوازن قدموں سے چلیں:</b> آہستہ اور سکون سے چلیں، اور یقینی بنائیں کہ سامنے صاف نظر آئے اور راستہ رکاوٹوں سے خالی ہو۔",
-          "carrying.p4":
-            "<b>کمر سے مڑنے سے بچیں:</b> سمت بدلنی ہو تو دھڑ کو مروڑنے کے بجائے پاؤں اور پورے جسم کو گھما کر مڑیں۔",
-          "carrying.p5":
-            "<b>اتارتے وقت بھی وہی طریقہ اپنائیں:</b> پہنچنے پر گھٹنوں کو موڑ کر اور پیٹھ کو سیدھا رکھ کر سامان کو نیچے رکھیں، اور اسے اچانک نہ پٹخیں۔",
-          "carrying.alt": "بھاری چیز اٹھا کر لے جانا",
-          "transfer.title":
-            "دو میزوں کے درمیان بھاری چیز منتقل کرنے کا درست طریقہ",
-          "transfer.text":
-            "دو قریب رکھی میزوں کے درمیان بھاری چیز منتقل کرنے کا درست طریقہ یہ ہے کہ آپ اپنے پورے جسم اور پاؤں کے ساتھ دوسری طرف گھومیں۔ غلط طریقہ یہ ہے کہ پاؤں کو جمائے رکھیں اور منتقل کرتے وقت پیٹھ کو مروڑیں۔",
-          "transfer.alt1":
-            "دو میزوں کے درمیان بھاری چیز منتقل کرنے کا درست طریقہ",
-          "transfer.alt2":
-            "دو میزوں کے درمیان بھاری چیز منتقل کرنے کا غلط طریقہ",
-        },
-      };
-    </script>
-    <!-- main script -->
-    <script src="../assets/phc.js"></script>
-  </body>
+  <!-- laptop position -->
+  <section class="slide" data-label="الكمبيوتر المحمول" data-i18n-label="lbl.laptop">
+    <div class="inner one">
+      <h2 class="rv" style="--i: 0" data-i18n="laptop.title">
+        وضعيات استخدام الكمبيوتر المحمول في المنزل
+      </h2>
+      <div class="pic wide deco rv" style="--i: 1" data-ph="صورة كبيرة">
+        <img src="../assets/BackErgo/using a laptop.jfif" alt="صورة توضح الجلوس الصحيح عند استخدام الكمبيوتر المحمول"
+          data-i18n-alt="laptop.alt" />
+      </div>
+      <p class="big-lead rv" style="--i: 2" data-i18n="laptop.text">
+        احرص على الجلوس بظهر مستقيم وعدم الانحناء أثناء العمل على الكمبيوتر.
+        ضع الجهاز على طاولة مرتفعة أو ارفع مستواه باستخدام بعض الكتب لضمان
+        وضعية صحية ومريحة.
+      </p>
+    </div>
+  </section>
+
+  <!-- office sitting -->
+  <section class="slide alt flip" data-label="المكتب" data-i18n-label="lbl.office">
+    <div class="inner">
+      <div class="head">
+        <h2 class="rv" style="--i: 0" data-i18n="office.title">
+          وضعية الجلوس في المكتب
+        </h2>
+      </div>
+      <div class="text">
+        <ul class="points">
+          <li class="rv" style="--i: 1" data-i18n="office.p1">
+            الكتف مسترخٍ
+          </li>
+          <li class="rv" style="--i: 2" data-i18n="office.p2">الظهر مسنود</li>
+          <li class="rv" style="--i: 3" data-i18n="office.p3">
+            الذراع مسنودة
+          </li>
+          <li class="rv" style="--i: 4" data-i18n="office.p4">الفخذ أفقي</li>
+          <li class="rv" style="--i: 5" data-i18n="office.p5">
+            القدم مسطحة على الأرض
+          </li>
+        </ul>
+      </div>
+      <div class="media rv" style="--i: 2">
+        <img src="../assets/BackErgo/Office ergonomics.jpg" alt="وضعية الجلوس الصحيحة في المكتب"
+          data-i18n-alt="office.alt" />
+      </div>
+    </div>
+  </section>
+
+  <!-- lifting from the ground -->
+  <section class="slide" data-label="رفع الأثقال" data-i18n-label="lbl.lifting">
+    <div class="inner">
+      <div class="head">
+        <h2 class="rv" style="--i: 0" data-i18n="lifting.title">
+          الطريقة السليمة لرفع الأثقال
+        </h2>
+        <p class="when rv" style="--i: 1" data-i18n="lifting.lead">
+          لضمان سلامة العمود الفقري وتجنب الإصابات، تعتمد الطريقة السليمة لرفع
+          الأثقال من الأرض على الخطوات الأساسية التالية:
+        </p>
+      </div>
+      <div class="text">
+        <ul class="points">
+          <li class="rv" style="--i: 2" data-i18n="lifting.p1">
+            <b>الاقتراب وتثبيت القدمين:</b> قف قريباً جداً من الثقل مع
+            المباعدة بين قدميك بعرض الكتفين لتحقيق توازن ثابت.
+          </li>
+          <li class="rv" style="--i: 3" data-i18n="lifting.p2">
+            <b>ثني الركبتين واستقامة الظهر:</b> انزل لأسفل عن طريق ثني
+            الركبتين والوركين مع الحفاظ على استقامة الظهر وتجنب تقويسه.
+          </li>
+          <li class="rv" style="--i: 4" data-i18n="lifting.p3">
+            <b>إحكام القبضة وشد البطن:</b> أمسك الثقل بإحكام بكلتا يديك، وشد
+            عضلات بطنك لدعم أسفل الظهر قبل البدء بالرفع.
+          </li>
+          <li class="rv" style="--i: 5" data-i18n="lifting.p4">
+            <b>الرفع بقوة الساقين:</b> ادفع الأرض بقدميك وارفع الثقل تدريجياً
+            بالاعتماد على عضلات الساقين والفخذين وليس الظهر.
+          </li>
+          <li class="rv" style="--i: 6" data-i18n="lifting.p5">
+            <b>إبقاء الثقل قريباً وتجنب الالتفاف:</b> اجعل الثقل ملاصقاً
+            لجسمك، وحرّك قدميك بالكامل عند تغيير الاتجاه بدلاً من لفّ خصرك.
+          </li>
+        </ul>
+      </div>
+      <div class="media rv" style="--i: 2">
+        <img src="../assets/BackErgo/lefting-lefting from ground.jpg" alt="رفع الأثقال من الأرض"
+          data-i18n-alt="lifting.alt" />
+      </div>
+    </div>
+  </section>
+
+  <!-- carrying heavy objects -->
+  <section class="slide alt flip" data-label="حمل الأثقال" data-i18n-label="lbl.carrying">
+    <div class="inner">
+      <div class="head">
+        <h2 class="rv" style="--i: 0" data-i18n="carrying.title">
+          الطريقة السليمة لحمل ونقل الأثقال
+        </h2>
+        <p class="when rv" style="--i: 1" data-i18n="carrying.lead">
+          للحفاظ على سلامة الظهر وتجنب الإصابات أثناء نقل الأغراض الثقيلة،
+          اتبع الخطوات الأساسية التالية:
+        </p>
+      </div>
+      <div class="text">
+        <ul class="points">
+          <li class="rv" style="--i: 2" data-i18n="carrying.p1">
+            <b>إبقاء الثقل ملاصقاً للجسم:</b> احمل الغرض قريباً جداً من صدرك
+            أو خصرك لتقليل الضغط على عضلات الظهر والذراعين.
+          </li>
+          <li class="rv" style="--i: 3" data-i18n="carrying.p2">
+            <b>الحفاظ على استقامة الظهر:</b> أبقِ ظهرك مستقيماً وكتفيك مشدودين
+            للخلف، وتجنب الانحناء للأمام أو الميل للخلف أثناء المشي.
+          </li>
+          <li class="rv" style="--i: 4" data-i18n="carrying.p3">
+            <b>المشي بخطوات ثابتة ومتزنة:</b> تحرك ببطء وهدوء مع التأكد من
+            وضوح الرؤية أمامك وخلو المسار من العوائق.
+          </li>
+          <li class="rv" style="--i: 5" data-i18n="carrying.p4">
+            <b>تجنب الالتفاف بالخصر:</b> عند الرغبة في تغيير الاتجاه، استدر
+            بتحريك قدميك وجسمك بالكامل بدلاً من لوي الجذع.
+          </li>
+          <li class="rv" style="--i: 6" data-i18n="carrying.p5">
+            <b>الإنزال بنفس طريقة الرفع:</b> عند الوصول، ضع الثقل بثني
+            الركبتين والحفاظ على استقامة الظهر، ولا ترمِه فجأة.
+          </li>
+        </ul>
+      </div>
+      <div class="media rv" style="--i: 2">
+        <img src="../assets/BackErgo/lefting-carring a box.jpg" alt="حمل الأثقال" data-i18n-alt="carrying.alt" />
+      </div>
+    </div>
+  </section>
+
+  <!-- transferring between two tables -->
+  <section class="slide" data-label="نقل الأثقال" data-i18n-label="lbl.transfer">
+    <div class="inner">
+      <div class="head">
+        <h2 class="rv" style="--i: 0" data-i18n="transfer.title">
+          الطريقة السليمة لنقل الأثقال بين طاولتين
+        </h2>
+        <p class="when rv" style="--i: 1" data-i18n="transfer.text">
+          الطريقة الصحيحة لنقل غرض ثقيل بين طاولتين متقاربتين هي الاستدارة
+          بجسمك وقدميك بالكامل نحو الجهة الأخرى، أما الطريقة الخاطئة فهي تثبيت
+          القدمين ولفّ الظهر أثناء النقل.
+        </p>
+      </div>
+      <div class="media rv" style="--i: 1">
+        <img src="../assets/BackErgo/lefting-transferring a box right.jpg"
+          alt="الطريقة الصحيحة لنقل الأثقال بين طاولتين" data-i18n-alt="transfer.alt1" />
+      </div>
+      <div class="media rv" style="--i: 2">
+        <img src="../assets/BackErgo/lefting-transferring a box wrong.jpg"
+          alt="الطريقة الخاطئة لنقل الأثقال بين طاولتين" data-i18n-alt="transfer.alt2" />
+      </div>
+    </div>
+  </section>
+
+  <!-- the footer page (shared) -->
+  <div data-phc="footer"></div>
+
+  <script>
+    /* page translations: key names follow the pattern  section.element  (e.g. lifting.p3, phone.alt1, sleepWhy.u2) */
+    window.PAGE_T = {
+      en: {
+        "mattress.title": "Choosing the Right Mattress",
+        "mattress.alt": "Choosing the right mattress",
+        "tips.title":
+          "Choose the right mattress by following these guidelines",
+        "tips.do": "Features of a good mattress",
+        "tips.do1":
+          "<b>Supports spinal alignment:</b> It maintains the body's natural curve and distributes weight evenly to help prevent back pain.",
+        "tips.do2":
+          "<b>Medium firmness and flexibility:</b> It offers an ideal balance between comfort and support, being neither too hard nor too soft.",
+        "tips.do3":
+          "<b>Reduced motion transfer and vibration isolation:</b> It prevents vibrations from passing across when your partner moves on the bed, ensuring uninterrupted sleep.",
+        "tips.dont": "Signs of a bad mattress",
+        "tips.dont1":
+          "<b>Obvious sagging and lumps:</b> A dip or sink in the middle or at the edges, which twists the spine during sleep.",
+        "tips.dont2":
+          "<b>Excessive firmness or softness:</b> Too much firmness causes pain at pressure points, and too much softness deprives the body of the support it needs.",
+        "tips.dont3":
+          "<b>Waking up with persistent pain:</b> Feeling stiffness in the back, numbness or tiredness on waking, which shows the mattress is not doing its job.",
+        "lbl.mattress": "Right mattress",
+        "lbl.mattressTips": "Mattress tips",
+        "doc.title": "Towards a Healthy Back | Primary Healthcare Centres",
+        "hero.title": "Towards a Healthy Back",
+        "lbl.sleep": "Sleeping positions",
+        "lbl.sleepWhy": "Benefits",
+        "lbl.phone": "Smartphone",
+        "lbl.driving": "Driving",
+        "lbl.laptop": "Laptop",
+        "lbl.office": "Office",
+        "lbl.lifting": "Lifting",
+        "lbl.carrying": "Carrying",
+        "lbl.transfer": "Moving loads",
+        "sleep.title": "Correct Sleeping Positions",
+        "sleep.alt": "Image showing correct sleeping positions",
+        "sleep.text":
+          "Placing a <b>pillow</b> under your knees while sleeping helps keep the spine straight and reduces pressure on the lower back, making sleep more comfortable and stable.",
+        "sleepWhy.title": "Why Is This Position Helpful?",
+        "sleepWhy.h1": "Benefits of this position",
+        "sleepWhy.b1":
+          "<b>Reduces pressure on the lower back:</b> Raising the knees slightly eases the strain on the lumbar muscles and puts the spine in a natural position.",
+        "sleepWhy.b2":
+          "<b>Improves blood circulation:</b> This position helps blood flow smoothly in the legs, especially for people who suffer from swelling or tiredness.",
+        "sleepWhy.b3":
+          "<b>Eases muscle tension:</b> It helps the leg and hip muscles relax, which reduces cramps during sleep.",
+        "sleepWhy.h2": "How to use the pillow correctly",
+        "sleepWhy.u1":
+          "Choose a <b>medium-height pillow</b> that raises your knees without causing excessive bending.",
+        "sleepWhy.u2":
+          "Lie on your back, then place the pillow <b>directly under your knees</b> so that your legs stay relaxed.",
+        "sleepWhy.u3":
+          "Make sure the pillow is stable and does not move during sleep, to ensure continuous support.",
+        "sleepWhy.u4":
+          "If you have chronic back pain, you can use a <b>long pillow</b> that extends from under the knees to the middle of the calves for greater comfort.",
+        "phone.title": "Using Phones and Smart Devices",
+        "phone.text":
+          "Keep your back and neck straight and raise the phone to eye level, whether you are sitting or standing, and avoid bending forward. Take a break every half hour to move your back and neck and ease muscle tension.",
+        "phone.alt1": "Image showing phone use while sitting",
+        "phone.alt2": "Image showing phone use while standing",
+        "driving.title": "Sitting Position While Driving",
+        "driving.alt": "Image showing the correct driving position",
+        "driving.text":
+          "Sit with your back flat against the backrest and your head level with the headrest, with a slight bend in your knees and elbows, and avoid leaning forward or backward. This position keeps the spine straight and reduces pressure on the neck and back while driving.",
+        "laptop.title": "Laptop Positions at Home",
+        "laptop.alt":
+          "Image showing correct sitting posture when using a laptop",
+        "laptop.text":
+          "Make sure to sit with a straight back and avoid slouching while working on the computer. Place the device on a raised table or raise it using a few books to ensure a healthy and comfortable position.",
+        "office.title": "Sitting Position at the Office",
+        "office.p1": "Shoulders relaxed",
+        "office.p2": "Back supported",
+        "office.p3": "Arms supported",
+        "office.p4": "Thighs horizontal",
+        "office.p5": "Feet flat on the floor",
+        "office.alt": "Correct sitting position at the office",
+        "lifting.title": "The Correct Way to Lift Heavy Objects",
+        "lifting.lead":
+          "To protect your spine and avoid injury, the correct way to lift heavy objects from the floor relies on the following basic steps:",
+        "lifting.p1":
+          "<b>Get close and set your feet:</b> Stand very close to the load with your feet shoulder-width apart for a stable balance.",
+        "lifting.p2":
+          "<b>Bend your knees and keep your back straight:</b> Lower yourself by bending your knees and hips while keeping your back straight and avoiding rounding it.",
+        "lifting.p3":
+          "<b>Grip firmly and tighten your abdomen:</b> Hold the load firmly with both hands and tighten your abdominal muscles to support your lower back before you start lifting.",
+        "lifting.p4":
+          "<b>Lift with your legs:</b> Push against the floor with your feet and lift the load gradually, relying on your leg and thigh muscles rather than your back.",
+        "lifting.p5":
+          "<b>Keep the load close and avoid twisting:</b> Keep the load against your body, and move your feet completely when changing direction instead of twisting your waist.",
+        "lifting.alt": "Lifting a heavy object from the floor",
+        "carrying.title": "The Correct Way to Carry and Move Heavy Objects",
+        "carrying.lead":
+          "To protect your back and avoid injury while moving heavy items, follow these basic steps:",
+        "carrying.p1":
+          "<b>Keep the load close to your body:</b> Carry the item very close to your chest or waist to reduce the strain on your back and arm muscles.",
+        "carrying.p2":
+          "<b>Keep your back straight:</b> Keep your back straight and your shoulders pulled back, and avoid bending forward or leaning backward while walking.",
+        "carrying.p3":
+          "<b>Walk with steady, balanced steps:</b> Move slowly and calmly, making sure you can see clearly ahead and the path is free of obstacles.",
+        "carrying.p4":
+          "<b>Avoid twisting at the waist:</b> When you want to change direction, turn by moving your feet and your whole body instead of twisting your torso.",
+        "carrying.p5":
+          "<b>Lower the load the same way you lifted it:</b> When you arrive, set the load down by bending your knees and keeping your back straight, and do not drop it suddenly.",
+        "carrying.alt": "Carrying a heavy object",
+        "transfer.title":
+          "The Correct Way to Move Heavy Objects Between Two Tables",
+        "transfer.text":
+          "The correct way to move a heavy item between two nearby tables is to turn your whole body and feet toward the other side. The wrong way is to keep your feet fixed and twist your back during the move.",
+        "transfer.alt1":
+          "The correct way to move heavy objects between two tables",
+        "transfer.alt2":
+          "The wrong way to move heavy objects between two tables",
+      },
+      hi: {
+        "mattress.title": "सही गद्दे का चुनाव",
+        "mattress.alt": "सही गद्दे का चुनाव",
+        "tips.title": "इन निर्देशों के अनुसार सही गद्दा चुनें",
+        "tips.do": "अच्छे गद्दे की विशेषताएँ",
+        "tips.do1":
+          "<b>रीढ़ की सीध में सहारा:</b> यह शरीर के प्राकृतिक वक्र को बनाए रखता है और वज़न को समान रूप से बाँटता है, जिससे पीठ दर्द से बचाव होता है।",
+        "tips.do2":
+          "<b>मध्यम कठोरता और लचीलापन:</b> यह आराम और सहारे के बीच आदर्श संतुलन देता है; न बहुत सख़्त, न बहुत धँसने वाला।",
+        "tips.do3":
+          "<b>हलचल का कम संचरण और कंपन से अलगाव:</b> बिस्तर पर साथी के हिलने पर कंपन आप तक नहीं पहुँचते, जिससे नींद निर्बाध रहती है।",
+        "tips.dont": "खराब गद्दे के संकेत",
+        "tips.dont1":
+          "<b>स्पष्ट धँसाव और गाँठें:</b> बीच में या किनारों पर गड्ढा या धँसाव, जिससे सोते समय रीढ़ मुड़ जाती है।",
+        "tips.dont2":
+          "<b>अत्यधिक कठोरता या नरमी:</b> अधिक कठोरता से दबाव वाले बिंदुओं पर दर्द होता है, और अधिक नरमी से शरीर को ज़रूरी सहारा नहीं मिल पाता।",
+        "tips.dont3":
+          "<b>जागने पर लगातार दर्द:</b> उठते समय पीठ में अकड़न, सुन्नपन या थकान महसूस होना, जो इस बात का संकेत है कि गद्दा उपयुक्त नहीं है।",
+        "lbl.mattress": "सही गद्दा",
+        "lbl.mattressTips": "गद्दा चुनने के निर्देश",
+        "doc.title": "स्वस्थ पीठ की ओर | प्राथमिक स्वास्थ्य देखभाल केंद्र",
+        "hero.title": "स्वस्थ पीठ की ओर",
+        "lbl.sleep": "सोने की मुद्रा",
+        "lbl.sleepWhy": "लाभ",
+        "lbl.phone": "स्मार्टफ़ोन",
+        "lbl.driving": "गाड़ी चलाना",
+        "lbl.laptop": "लैपटॉप",
+        "lbl.office": "ऑफ़िस",
+        "lbl.lifting": "वज़न उठाना",
+        "lbl.carrying": "सामान ले जाना",
+        "lbl.transfer": "सामान स्थानांतरित करना",
+        "sleep.title": "सोने की सही मुद्राएँ",
+        "sleep.alt": "सोने की सही मुद्राएँ दर्शाने वाली तस्वीर",
+        "sleep.text":
+          "सोते समय घुटनों के नीचे <b>तकिया</b> रखने से रीढ़ सीधी रहती है और कमर के निचले हिस्से पर दबाव कम होता है, जिससे नींद अधिक आरामदायक और स्थिर होती है।",
+        "sleepWhy.title": "यह मुद्रा लाभदायक क्यों है?",
+        "sleepWhy.h1": "इस मुद्रा के लाभ",
+        "sleepWhy.b1":
+          "<b>कमर के निचले हिस्से पर दबाव कम करना:</b> घुटनों को थोड़ा ऊपर उठाने से कमर की मांसपेशियों का खिंचाव घटता है और रीढ़ को प्राकृतिक स्थिति मिलती है।",
+        "sleepWhy.b2":
+          "<b>रक्त संचार में सुधार:</b> यह मुद्रा पैरों में रक्त के सुचारु प्रवाह में मदद करती है, खासकर उन लोगों के लिए जिन्हें सूजन या थकान की शिकायत रहती है।",
+        "sleepWhy.b3":
+          "<b>मांसपेशियों का तनाव कम करना:</b> यह पैरों और कूल्हों की मांसपेशियों को शिथिल करने में मदद करती है, जिससे सोते समय ऐंठन कम होती है।",
+        "sleepWhy.h2": "तकिये का सही उपयोग कैसे करें",
+        "sleepWhy.u1":
+          "<b>मध्यम ऊँचाई का तकिया</b> चुनें, जो घुटनों को उठाए लेकिन अत्यधिक मोड़ न पैदा करे।",
+        "sleepWhy.u2":
+          "पीठ के बल लेटें, फिर तकिये को <b>सीधे घुटनों के नीचे</b> रखें ताकि दोनों पैर शिथिल रहें।",
+        "sleepWhy.u3":
+          "सुनिश्चित करें कि तकिया स्थिर रहे और सोते समय हिले नहीं, ताकि लगातार सहारा मिलता रहे।",
+        "sleepWhy.u4":
+          "यदि आपको पीठ में पुराना दर्द रहता है, तो अधिक आराम के लिए घुटनों के नीचे से पिंडलियों के बीच तक फैला <b>लंबा तकिया</b> इस्तेमाल किया जा सकता है।",
+        "phone.title": "फ़ोन और स्मार्ट उपकरणों का उपयोग",
+        "phone.text":
+          "अपनी पीठ और गर्दन को सीधा रखें और फ़ोन को आँखों के स्तर तक उठाएँ, चाहे आप बैठे हों या खड़े, और आगे झुकने से बचें। पीठ और गर्दन को हिलाने-डुलाने और मांसपेशियों का तनाव कम करने के लिए हर आधे घंटे में विराम लें।",
+        "phone.alt1": "बैठकर फ़ोन इस्तेमाल करने को दर्शाने वाली तस्वीर",
+        "phone.alt2": "खड़े होकर फ़ोन इस्तेमाल करने को दर्शाने वाली तस्वीर",
+        "driving.title": "गाड़ी चलाते समय बैठने की सही मुद्रा",
+        "driving.alt": "गाड़ी चलाते समय सही मुद्रा दर्शाने वाली तस्वीर",
+        "driving.text":
+          "इस तरह बैठें कि आपकी पीठ सीट के सहारे से सटी हो और सिर हेडरेस्ट के स्तर पर हो, घुटनों और कोहनियों में हल्का मोड़ रहे, और आगे या पीछे झुकने से बचें। यह मुद्रा रीढ़ को सीधा रखती है और गाड़ी चलाते समय गर्दन और पीठ पर दबाव कम करती है।",
+        "laptop.title": "घर पर लैपटॉप इस्तेमाल करने की सही मुद्राएँ",
+        "laptop.alt":
+          "लैपटॉप इस्तेमाल करते समय सही बैठने की मुद्रा दर्शाने वाली तस्वीर",
+        "laptop.text":
+          "कंप्यूटर पर काम करते समय पीठ सीधी रखकर बैठें और झुकने से बचें। स्वस्थ और आरामदायक मुद्रा के लिए डिवाइस को ऊँची मेज़ पर रखें या कुछ किताबों के सहारे ऊँचा कर लें।",
+        "office.title": "ऑफ़िस में बैठने की सही मुद्रा",
+        "office.p1": "कंधे शिथिल",
+        "office.p2": "पीठ को सहारा",
+        "office.p3": "बाँहों को सहारा",
+        "office.p4": "जाँघें क्षैतिज",
+        "office.p5": "पैर ज़मीन पर सपाट",
+        "office.alt": "ऑफ़िस में बैठने की सही मुद्रा",
+        "lifting.title": "भारी वस्तुओं को उठाने का सही तरीका",
+        "lifting.lead":
+          "रीढ़ की सुरक्षा और चोट से बचाव के लिए, भारी वस्तुओं को ज़मीन से उठाने का सही तरीका इन बुनियादी चरणों पर आधारित है:",
+        "lifting.p1":
+          "<b>पास आएँ और पैर जमाएँ:</b> वस्तु के बहुत पास खड़े हों और स्थिर संतुलन के लिए पैरों को कंधों की चौड़ाई के बराबर फैलाएँ।",
+        "lifting.p2":
+          "<b>घुटने मोड़ें और पीठ सीधी रखें:</b> घुटनों और कूल्हों को मोड़कर नीचे आएँ, पीठ को सीधा रखें और उसे गोल करने से बचें।",
+        "lifting.p3":
+          "<b>मज़बूत पकड़ और पेट को कसें:</b> वस्तु को दोनों हाथों से मज़बूती से पकड़ें और उठाना शुरू करने से पहले कमर के निचले हिस्से को सहारा देने के लिए पेट की मांसपेशियों को कसें।",
+        "lifting.p4":
+          "<b>पैरों की ताकत से उठाएँ:</b> पैरों से ज़मीन को दबाएँ और पीठ की बजाय पैरों और जाँघों की मांसपेशियों के सहारे वस्तु को धीरे-धीरे उठाएँ।",
+        "lifting.p5":
+          "<b>वस्तु को पास रखें और मुड़ने से बचें:</b> वस्तु को अपने शरीर से सटाकर रखें, और दिशा बदलते समय कमर को घुमाने के बजाय पैरों को पूरी तरह घुमाएँ।",
+        "lifting.alt": "भारी वस्तु को ज़मीन से उठाना",
+        "carrying.title": "भारी वस्तुओं को ले जाने का सही तरीका",
+        "carrying.lead":
+          "भारी सामान ले जाते समय पीठ की सुरक्षा और चोट से बचाव के लिए इन बुनियादी चरणों का पालन करें:",
+        "carrying.p1":
+          "<b>वस्तु को शरीर से सटाकर रखें:</b> पीठ और बाँहों की मांसपेशियों पर दबाव घटाने के लिए सामान को अपनी छाती या कमर के बहुत पास रखकर उठाएँ।",
+        "carrying.p2":
+          "<b>पीठ को सीधा रखें:</b> पीठ को सीधा और कंधों को पीछे की ओर खिंचा हुआ रखें, और चलते समय आगे झुकने या पीछे की ओर झुकने से बचें।",
+        "carrying.p3":
+          "<b>स्थिर और संतुलित क़दमों से चलें:</b> धीरे और शांति से चलें, और सुनिश्चित करें कि सामने साफ़ दिखाई दे और रास्ता बाधाओं से मुक्त हो।",
+        "carrying.p4":
+          "<b>कमर से मुड़ने से बचें:</b> दिशा बदलनी हो तो धड़ को मरोड़ने के बजाय पैरों और पूरे शरीर को घुमाकर मुड़ें।",
+        "carrying.p5":
+          "<b>उतारते समय भी वही तरीका अपनाएँ:</b> पहुँचने पर घुटनों को मोड़कर और पीठ को सीधा रखकर सामान को नीचे रखें, और उसे अचानक न पटकें।",
+        "carrying.alt": "भारी वस्तु को ले जाना",
+        "transfer.title": "दो मेज़ों के बीच भारी वस्तु ले जाने का सही तरीका",
+        "transfer.text":
+          "दो पास-पास रखी मेज़ों के बीच भारी वस्तु ले जाने का सही तरीका है कि आप पूरे शरीर और पैरों के साथ दूसरी ओर घूमें। गलत तरीका है पैरों को जमाए रखकर ले जाते समय पीठ को मरोड़ना।",
+        "transfer.alt1": "दो मेज़ों के बीच भारी वस्तु ले जाने का सही तरीका",
+        "transfer.alt2": "दो मेज़ों के बीच भारी वस्तु ले जाने का गलत तरीका",
+      },
+      ur: {
+        "mattress.title": "مناسب گدے کا انتخاب",
+        "mattress.alt": "مناسب گدے کا انتخاب",
+        "tips.title": "ان ہدایات کے مطابق مناسب گدا منتخب کریں",
+        "tips.do": "اچھے گدے کی خصوصیات",
+        "tips.do1":
+          "<b>ریڑھ کی ہڈی کی سیدھ میں سہارا:</b> یہ جسم کے قدرتی خم کو برقرار رکھتا ہے اور وزن کو یکساں طور پر تقسیم کرتا ہے تاکہ پیٹھ کے درد سے بچاؤ ہو۔",
+        "tips.do2":
+          "<b>درمیانی سختی اور لچک:</b> یہ آرام اور سہارے کے درمیان مثالی توازن فراہم کرتا ہے، نہ بہت سخت اور نہ بہت دھنسنے والا۔",
+        "tips.do3":
+          "<b>حرکت کی منتقلی میں کمی اور تھرتھراہٹ سے تحفظ:</b> بستر پر ساتھی کے ہلنے سے پیدا ہونے والی تھرتھراہٹ منتقل نہیں ہوتی، جس سے نیند بلا رکاوٹ جاری رہتی ہے۔",
+        "tips.dont": "خراب گدے کی علامات",
+        "tips.dont1":
+          "<b>نمایاں دھنساؤ اور گانٹھیں:</b> درمیان یا کناروں میں گڑھا یا دھنساؤ، جس سے سوتے وقت ریڑھ کی ہڈی ٹیڑھی ہو جاتی ہے۔",
+        "tips.dont2":
+          "<b>حد سے زیادہ سختی یا نرمی:</b> زیادہ سختی دباؤ کے مقامات پر درد پیدا کرتی ہے، اور زیادہ نرمی جسم کو ضروری سہارے سے محروم کر دیتی ہے۔",
+        "tips.dont3":
+          "<b>جاگنے پر مسلسل درد:</b> اٹھتے وقت پیٹھ میں اکڑاہٹ، سن ہونے کا احساس یا تھکن محسوس ہونا، جو اس بات کی علامت ہے کہ گدا مناسب نہیں۔",
+        "lbl.mattress": "مناسب گدا",
+        "lbl.mattressTips": "گدا منتخب کرنے کی ہدایات",
+        "doc.title": "صحت مند پیٹھ کی طرف | بنیادی صحت کی دیکھ بھال کے مراکز",
+        "hero.title": "صحت مند پیٹھ کی طرف",
+        "lbl.sleep": "سونے کی حالت",
+        "lbl.sleepWhy": "فوائد",
+        "lbl.phone": "سمارٹ فون",
+        "lbl.driving": "گاڑی چلانا",
+        "lbl.laptop": "لیپ ٹاپ",
+        "lbl.office": "دفتر",
+        "lbl.lifting": "وزن اٹھانا",
+        "lbl.carrying": "سامان لے جانا",
+        "lbl.transfer": "سامان منتقل کرنا",
+        "sleep.title": "سونے کی درست حالتیں",
+        "sleep.alt": "سونے کی درست حالتیں دکھانے والی تصویر",
+        "sleep.text":
+          "سوتے وقت گھٹنوں کے نیچے <b>تکیہ</b> رکھنے سے ریڑھ کی ہڈی سیدھی رہتی ہے اور کمر کے نچلے حصے پر دباؤ کم ہوتا ہے، جس سے نیند زیادہ آرام دہ اور پرسکون ہوتی ہے۔",
+        "sleepWhy.title": "یہ حالت مفید کیوں ہے؟",
+        "sleepWhy.h1": "اس حالت کے فوائد",
+        "sleepWhy.b1":
+          "<b>کمر کے نچلے حصے پر دباؤ میں کمی:</b> گھٹنوں کو ذرا اوپر اٹھانے سے کمر کے پٹھوں کا کھنچاؤ کم ہوتا ہے اور ریڑھ کی ہڈی کو قدرتی حالت ملتی ہے۔",
+        "sleepWhy.b2":
+          "<b>خون کی گردش میں بہتری:</b> یہ حالت ٹانگوں میں خون کے ہموار بہاؤ میں مدد دیتی ہے، خاص طور پر ان لوگوں کے لیے جنہیں سوجن یا تھکن کی شکایت رہتی ہے۔",
+        "sleepWhy.b3":
+          "<b>پٹھوں کے تناؤ میں کمی:</b> یہ ٹانگوں اور کولھوں کے پٹھوں کو ڈھیلا کرنے میں مدد دیتی ہے، جس سے نیند کے دوران اینٹھن کم ہوتی ہے۔",
+        "sleepWhy.h2": "تکیے کا درست استعمال کیسے کریں",
+        "sleepWhy.u1":
+          "<b>درمیانی اونچائی کا تکیہ</b> منتخب کریں جو گھٹنوں کو اٹھائے مگر ضرورت سے زیادہ خم پیدا نہ کرے۔",
+        "sleepWhy.u2":
+          "پیٹھ کے بل لیٹیں، پھر تکیے کو <b>عین گھٹنوں کے نیچے</b> رکھیں تاکہ دونوں ٹانگیں ڈھیلی رہیں۔",
+        "sleepWhy.u3":
+          "یقینی بنائیں کہ تکیہ مستحکم رہے اور نیند کے دوران نہ ہلے تاکہ مسلسل سہارا ملتا رہے۔",
+        "sleepWhy.u4":
+          "اگر آپ کو پیٹھ میں دائمی درد رہتا ہے تو زیادہ آرام کے لیے گھٹنوں کے نیچے سے پنڈلیوں کے درمیان تک پھیلا ہوا <b>لمبا تکیہ</b> استعمال کیا جا سکتا ہے۔",
+        "phone.title": "فون اور سمارٹ آلات کا استعمال",
+        "phone.text":
+          "اپنی پیٹھ اور گردن کو سیدھا رکھیں اور فون کو آنکھوں کی سطح تک اٹھائیں، چاہے آپ بیٹھے ہوں یا کھڑے، اور آگے جھکنے سے بچیں۔ پیٹھ اور گردن کو حرکت دینے اور پٹھوں کا تناؤ کم کرنے کے لیے ہر آدھے گھنٹے بعد وقفہ لیں۔",
+        "phone.alt1": "بیٹھ کر فون استعمال کرنے کو دکھانے والی تصویر",
+        "phone.alt2": "کھڑے ہو کر فون استعمال کرنے کو دکھانے والی تصویر",
+        "driving.title": "گاڑی چلاتے وقت بیٹھنے کی درست حالت",
+        "driving.alt": "گاڑی چلاتے وقت درست حالت دکھانے والی تصویر",
+        "driving.text":
+          "اس طرح بیٹھیں کہ آپ کی پیٹھ سیٹ کی ٹیک سے لگی ہو اور سر ہیڈ ریسٹ کی سطح پر ہو، گھٹنوں اور کہنیوں میں ہلکا سا خم رہے، اور آگے یا پیچھے جھکنے سے بچیں۔ یہ حالت ریڑھ کی ہڈی کو سیدھا رکھتی ہے اور گاڑی چلاتے وقت گردن اور پیٹھ پر دباؤ کم کرتی ہے۔",
+        "laptop.title": "گھر پر لیپ ٹاپ استعمال کرنے کی درست حالتیں",
+        "laptop.alt":
+          "لیپ ٹاپ استعمال کرتے وقت بیٹھنے کی درست حالت دکھانے والی تصویر",
+        "laptop.text":
+          "کمپیوٹر پر کام کرتے وقت پیٹھ سیدھی رکھ کر بیٹھیں اور جھکنے سے بچیں۔ صحت مند اور آرام دہ حالت کے لیے آلے کو اونچی میز پر رکھیں یا چند کتابوں کی مدد سے اونچا کر لیں۔",
+        "office.title": "دفتر میں بیٹھنے کی درست حالت",
+        "office.p1": "کندھے ڈھیلے",
+        "office.p2": "پیٹھ کو سہارا",
+        "office.p3": "بازوؤں کو سہارا",
+        "office.p4": "رانیں افقی",
+        "office.p5": "پاؤں زمین پر سیدھے",
+        "office.alt": "دفتر میں بیٹھنے کی درست حالت",
+        "lifting.title": "بھاری چیزیں اٹھانے کا درست طریقہ",
+        "lifting.lead":
+          "ریڑھ کی ہڈی کی حفاظت اور چوٹ سے بچاؤ کے لیے، بھاری چیزوں کو زمین سے اٹھانے کا درست طریقہ درج ذیل بنیادی مراحل پر مبنی ہے:",
+        "lifting.p1":
+          "<b>قریب آئیں اور پاؤں جمائیں:</b> بھاری چیز کے بہت قریب کھڑے ہوں اور مستحکم توازن کے لیے پاؤں کو کندھوں کی چوڑائی کے برابر کھولیں۔",
+        "lifting.p2":
+          "<b>گھٹنے موڑیں اور پیٹھ سیدھی رکھیں:</b> گھٹنوں اور کولھوں کو موڑ کر نیچے آئیں، پیٹھ کو سیدھا رکھیں اور اسے گول کرنے سے بچیں۔",
+        "lifting.p3":
+          "<b>مضبوط گرفت اور پیٹ کو کسیں:</b> بھاری چیز کو دونوں ہاتھوں سے مضبوطی سے پکڑیں اور اٹھانا شروع کرنے سے پہلے کمر کے نچلے حصے کو سہارا دینے کے لیے پیٹ کے پٹھوں کو کسیں۔",
+        "lifting.p4":
+          "<b>ٹانگوں کی طاقت سے اٹھائیں:</b> پاؤں سے زمین کو دبائیں اور پیٹھ کے بجائے ٹانگوں اور رانوں کے پٹھوں کے سہارے بھاری چیز کو آہستہ آہستہ اٹھائیں۔",
+        "lifting.p5":
+          "<b>چیز کو قریب رکھیں اور مڑنے سے بچیں:</b> بھاری چیز کو اپنے جسم سے لگا کر رکھیں، اور سمت بدلتے وقت کمر کو گھمانے کے بجائے پاؤں کو پوری طرح گھمائیں۔",
+        "lifting.alt": "بھاری چیز کو زمین سے اٹھانا",
+        "carrying.title": "بھاری چیزیں اٹھا کر لے جانے کا درست طریقہ",
+        "carrying.lead":
+          "بھاری سامان لے جاتے وقت پیٹھ کی حفاظت اور چوٹ سے بچاؤ کے لیے درج ذیل بنیادی مراحل پر عمل کریں:",
+        "carrying.p1":
+          "<b>بھاری چیز کو جسم سے لگا کر رکھیں:</b> پیٹھ اور بازوؤں کے پٹھوں پر دباؤ کم کرنے کے لیے سامان کو اپنے سینے یا کمر کے بہت قریب رکھ کر اٹھائیں۔",
+        "carrying.p2":
+          "<b>پیٹھ کو سیدھا رکھیں:</b> پیٹھ کو سیدھا اور کندھوں کو پیچھے کی طرف کھنچا ہوا رکھیں، اور چلتے وقت آگے جھکنے یا پیچھے کی طرف جھکنے سے بچیں۔",
+        "carrying.p3":
+          "<b>مستحکم اور متوازن قدموں سے چلیں:</b> آہستہ اور سکون سے چلیں، اور یقینی بنائیں کہ سامنے صاف نظر آئے اور راستہ رکاوٹوں سے خالی ہو۔",
+        "carrying.p4":
+          "<b>کمر سے مڑنے سے بچیں:</b> سمت بدلنی ہو تو دھڑ کو مروڑنے کے بجائے پاؤں اور پورے جسم کو گھما کر مڑیں۔",
+        "carrying.p5":
+          "<b>اتارتے وقت بھی وہی طریقہ اپنائیں:</b> پہنچنے پر گھٹنوں کو موڑ کر اور پیٹھ کو سیدھا رکھ کر سامان کو نیچے رکھیں، اور اسے اچانک نہ پٹخیں۔",
+        "carrying.alt": "بھاری چیز اٹھا کر لے جانا",
+        "transfer.title":
+          "دو میزوں کے درمیان بھاری چیز منتقل کرنے کا درست طریقہ",
+        "transfer.text":
+          "دو قریب رکھی میزوں کے درمیان بھاری چیز منتقل کرنے کا درست طریقہ یہ ہے کہ آپ اپنے پورے جسم اور پاؤں کے ساتھ دوسری طرف گھومیں۔ غلط طریقہ یہ ہے کہ پاؤں کو جمائے رکھیں اور منتقل کرتے وقت پیٹھ کو مروڑیں۔",
+        "transfer.alt1":
+          "دو میزوں کے درمیان بھاری چیز منتقل کرنے کا درست طریقہ",
+        "transfer.alt2":
+          "دو میزوں کے درمیان بھاری چیز منتقل کرنے کا غلط طریقہ",
+      },
+    };
+  </script>
+  <!-- main script -->
+  <script src="../assets/phc.js"></script>
+</body>
+
 </html>
